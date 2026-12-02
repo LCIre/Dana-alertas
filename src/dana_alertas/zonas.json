@@ -1,0 +1,2993 @@
+{
+ "fuente": "Umbrales: AEMET Meteoalerta Anexo 1 (31-may-2022). Puntos: punto representativo dentro de cada zona del shapefile oficial AEMET-meteoalerta-v6 (obra derivada de BDLJE CC-BY ign.es). Cada umbral es [amarillo, naranja, rojo] en mm.",
+ "zonas": [
+  {
+   "codigo": "610401",
+   "nombre": "Valle del Almanzora y Los Vélez",
+   "provincia": "Almería",
+   "comunidad": "Andalucía",
+   "latitud": 37.539,
+   "longitud": -2.133,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "610402",
+   "nombre": "Nacimiento y Campo de Tabernas",
+   "provincia": "Almería",
+   "comunidad": "Andalucía",
+   "latitud": 37.129,
+   "longitud": -2.472,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "610403",
+   "nombre": "Poniente y Almería Capital",
+   "provincia": "Almería",
+   "comunidad": "Andalucía",
+   "latitud": 36.895,
+   "longitud": -2.646,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "610404",
+   "nombre": "Levante almeriense",
+   "provincia": "Almería",
+   "comunidad": "Andalucía",
+   "latitud": 37.085,
+   "longitud": -1.923,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "611101",
+   "nombre": "Grazalema",
+   "provincia": "Cádiz",
+   "comunidad": "Andalucía",
+   "latitud": 36.428,
+   "longitud": -5.466,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "611102",
+   "nombre": "Campiña gaditana",
+   "provincia": "Cádiz",
+   "comunidad": "Andalucía",
+   "latitud": 36.591,
+   "longitud": -5.789,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "611103",
+   "nombre": "Litoral gaditano",
+   "provincia": "Cádiz",
+   "comunidad": "Andalucía",
+   "latitud": 36.519,
+   "longitud": -6.075,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "611104",
+   "nombre": "Estrecho",
+   "provincia": "Cádiz",
+   "comunidad": "Andalucía",
+   "latitud": 36.185,
+   "longitud": -5.57,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "611401",
+   "nombre": "Sierra y Pedroches",
+   "provincia": "Córdoba",
+   "comunidad": "Andalucía",
+   "latitud": 38.214,
+   "longitud": -5.046,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "611402",
+   "nombre": "Campiña cordobesa",
+   "provincia": "Córdoba",
+   "comunidad": "Andalucía",
+   "latitud": 37.838,
+   "longitud": -4.725,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "611403",
+   "nombre": "Subbética cordobesa",
+   "provincia": "Córdoba",
+   "comunidad": "Andalucía",
+   "latitud": 37.501,
+   "longitud": -4.416,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "611801",
+   "nombre": "Cuenca del Genil",
+   "provincia": "Granada",
+   "comunidad": "Andalucía",
+   "latitud": 37.23,
+   "longitud": -3.801,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "611802",
+   "nombre": "Guadix y Baza",
+   "provincia": "Granada",
+   "comunidad": "Andalucía",
+   "latitud": 37.586,
+   "longitud": -2.833,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "611803",
+   "nombre": "Nevada y Alpujarras",
+   "provincia": "Granada",
+   "comunidad": "Andalucía",
+   "latitud": 36.961,
+   "longitud": -3.367,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "611804",
+   "nombre": "Costa granadina",
+   "provincia": "Granada",
+   "comunidad": "Andalucía",
+   "latitud": 36.812,
+   "longitud": -3.581,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "612101",
+   "nombre": "Aracena",
+   "provincia": "Huelva",
+   "comunidad": "Andalucía",
+   "latitud": 37.856,
+   "longitud": -6.647,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "612102",
+   "nombre": "Andévalo y Condado",
+   "provincia": "Huelva",
+   "comunidad": "Andalucía",
+   "latitud": 37.404,
+   "longitud": -6.754,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "612103",
+   "nombre": "Litoral de Huelva",
+   "provincia": "Huelva",
+   "comunidad": "Andalucía",
+   "latitud": 37.11,
+   "longitud": -6.61,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "612301",
+   "nombre": "Morena y Condado",
+   "provincia": "Jaén",
+   "comunidad": "Andalucía",
+   "latitud": 38.214,
+   "longitud": -3.624,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "612302",
+   "nombre": "Cazorla y Segura",
+   "provincia": "Jaén",
+   "comunidad": "Andalucía",
+   "latitud": 38.064,
+   "longitud": -2.872,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "612303",
+   "nombre": "Valle del Guadalquivir de Jaén",
+   "provincia": "Jaén",
+   "comunidad": "Andalucía",
+   "latitud": 37.842,
+   "longitud": -3.864,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "612304",
+   "nombre": "Capital y Montes de Jaén",
+   "provincia": "Jaén",
+   "comunidad": "Andalucía",
+   "latitud": 37.656,
+   "longitud": -3.43,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "612901",
+   "nombre": "Antequera",
+   "provincia": "Málaga",
+   "comunidad": "Andalucía",
+   "latitud": 37.08,
+   "longitud": -4.628,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "612902",
+   "nombre": "Ronda",
+   "provincia": "Málaga",
+   "comunidad": "Andalucía",
+   "latitud": 36.688,
+   "longitud": -5.171,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "612903",
+   "nombre": "Sol y Guadalhorce",
+   "provincia": "Málaga",
+   "comunidad": "Andalucía",
+   "latitud": 36.638,
+   "longitud": -4.765,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "612904",
+   "nombre": "Axarquía",
+   "provincia": "Málaga",
+   "comunidad": "Andalucía",
+   "latitud": 36.868,
+   "longitud": -4.12,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "614101",
+   "nombre": "Sierra norte de Sevilla",
+   "provincia": "Sevilla",
+   "comunidad": "Andalucía",
+   "latitud": 37.91,
+   "longitud": -5.772,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "614102",
+   "nombre": "Campiña sevillana",
+   "provincia": "Sevilla",
+   "comunidad": "Andalucía",
+   "latitud": 37.312,
+   "longitud": -5.661,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "614103",
+   "nombre": "Sierra sur de Sevilla",
+   "provincia": "Sevilla",
+   "comunidad": "Andalucía",
+   "latitud": 37.193,
+   "longitud": -4.911,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "622201",
+   "nombre": "Pirineo oscense",
+   "provincia": "Huesca",
+   "comunidad": "Aragón",
+   "latitud": 42.439,
+   "longitud": 0.034,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "622202",
+   "nombre": "Centro de Huesca",
+   "provincia": "Huesca",
+   "comunidad": "Aragón",
+   "latitud": 42.158,
+   "longitud": -0.216,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "622203",
+   "nombre": "Sur de Huesca",
+   "provincia": "Huesca",
+   "comunidad": "Aragón",
+   "latitud": 41.715,
+   "longitud": -0.061,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "624401",
+   "nombre": "Albarracín y Jiloca",
+   "provincia": "Teruel",
+   "comunidad": "Aragón",
+   "latitud": 40.63,
+   "longitud": -1.137,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "624402",
+   "nombre": "Gúdar y Maestrazgo",
+   "provincia": "Teruel",
+   "comunidad": "Aragón",
+   "latitud": 40.504,
+   "longitud": -0.53,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "624403",
+   "nombre": "Bajo Aragón de Teruel",
+   "provincia": "Teruel",
+   "comunidad": "Aragón",
+   "latitud": 41.015,
+   "longitud": -0.239,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "625001",
+   "nombre": "Cinco Villas de Zaragoza",
+   "provincia": "Zaragoza",
+   "comunidad": "Aragón",
+   "latitud": 42.29,
+   "longitud": -1.143,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "625002",
+   "nombre": "Ibérica zaragozana",
+   "provincia": "Zaragoza",
+   "comunidad": "Aragón",
+   "latitud": 41.47,
+   "longitud": -1.505,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "625003",
+   "nombre": "Ribera del Ebro de Zaragoza",
+   "provincia": "Zaragoza",
+   "comunidad": "Aragón",
+   "latitud": 41.535,
+   "longitud": -0.611,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "633301",
+   "nombre": "Litoral occidental asturiano",
+   "provincia": "Asturias",
+   "comunidad": "Principado de Asturias",
+   "latitud": 43.49,
+   "longitud": -6.465,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "633302",
+   "nombre": "Litoral oriental asturiano",
+   "provincia": "Asturias",
+   "comunidad": "Principado de Asturias",
+   "latitud": 43.498,
+   "longitud": -5.535,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "633303",
+   "nombre": "Suroccidental asturiana",
+   "provincia": "Asturias",
+   "comunidad": "Principado de Asturias",
+   "latitud": 43.194,
+   "longitud": -6.602,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "633304",
+   "nombre": "Central y Valles Mineros",
+   "provincia": "Asturias",
+   "comunidad": "Principado de Asturias",
+   "latitud": 43.333,
+   "longitud": -5.861,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "633305",
+   "nombre": "Cordillera y Picos de Europa",
+   "provincia": "Asturias",
+   "comunidad": "Principado de Asturias",
+   "latitud": 43.208,
+   "longitud": -5.224,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "645401",
+   "nombre": "Sierra Tramontana",
+   "provincia": "Mallorca",
+   "comunidad": "Illes Balears",
+   "latitud": 39.747,
+   "longitud": 2.712,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "645402",
+   "nombre": "Norte y nordeste de Mallorca",
+   "provincia": "Mallorca",
+   "comunidad": "Illes Balears",
+   "latitud": 39.814,
+   "longitud": 3.029,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "645403",
+   "nombre": "Interior de Mallorca",
+   "provincia": "Mallorca",
+   "comunidad": "Illes Balears",
+   "latitud": 39.642,
+   "longitud": 2.959,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "645404",
+   "nombre": "Sur de Mallorca",
+   "provincia": "Mallorca",
+   "comunidad": "Illes Balears",
+   "latitud": 39.477,
+   "longitud": 2.846,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "645405",
+   "nombre": "Levante mallorquín",
+   "provincia": "Mallorca",
+   "comunidad": "Illes Balears",
+   "latitud": 39.474,
+   "longitud": 3.174,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "645501",
+   "nombre": "Menorca",
+   "provincia": "Menorca",
+   "comunidad": "Illes Balears",
+   "latitud": 39.956,
+   "longitud": 4.056,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "659001",
+   "nombre": "Norte de Gran Canaria",
+   "provincia": "Gran Canaria",
+   "comunidad": "Canarias",
+   "latitud": 28.095,
+   "longitud": -15.562,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "659003",
+   "nombre": "Cumbres de Gran Canaria",
+   "provincia": "Gran Canaria",
+   "comunidad": "Canarias",
+   "latitud": 27.966,
+   "longitud": -15.645,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "659004",
+   "nombre": "Este, sur y oeste de Gran Canaria",
+   "provincia": "Gran Canaria",
+   "comunidad": "Canarias",
+   "latitud": 27.897,
+   "longitud": -15.597,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "659101",
+   "nombre": "Lanzarote",
+   "provincia": "Lanzarote",
+   "comunidad": "Canarias",
+   "latitud": 29.037,
+   "longitud": -13.641,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "659201",
+   "nombre": "Fuerteventura",
+   "provincia": "Fuerteventura",
+   "comunidad": "Canarias",
+   "latitud": 28.409,
+   "longitud": -14.002,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "663901",
+   "nombre": "Litoral cántabro",
+   "provincia": "Cantabria",
+   "comunidad": "Cantabria",
+   "latitud": 43.393,
+   "longitud": -3.751,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "663902",
+   "nombre": "Liébana",
+   "provincia": "Cantabria",
+   "comunidad": "Cantabria",
+   "latitud": 43.157,
+   "longitud": -4.661,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "663903",
+   "nombre": "Centro y valle de Villaverde",
+   "provincia": "Cantabria",
+   "comunidad": "Cantabria",
+   "latitud": 43.167,
+   "longitud": -4.075,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "663904",
+   "nombre": "Cantabria del Ebro",
+   "provincia": "Cantabria",
+   "comunidad": "Cantabria",
+   "latitud": 42.923,
+   "longitud": -4.11,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "670501",
+   "nombre": "Meseta de Ávila",
+   "provincia": "Ávila",
+   "comunidad": "Castilla y León",
+   "latitud": 40.944,
+   "longitud": -4.843,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "670502",
+   "nombre": "Sistema Central de Ávila",
+   "provincia": "Ávila",
+   "comunidad": "Castilla y León",
+   "latitud": 40.544,
+   "longitud": -4.877,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "670503",
+   "nombre": "Sur de Ávila",
+   "provincia": "Ávila",
+   "comunidad": "Castilla y León",
+   "latitud": 40.261,
+   "longitud": -5.016,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "670901",
+   "nombre": "Cordillera Cantábrica de Burgos",
+   "provincia": "Burgos",
+   "comunidad": "Castilla y León",
+   "latitud": 42.866,
+   "longitud": -3.678,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "670902",
+   "nombre": "Norte de Burgos",
+   "provincia": "Burgos",
+   "comunidad": "Castilla y León",
+   "latitud": 42.772,
+   "longitud": -3.309,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "670903",
+   "nombre": "Condado de Treviño",
+   "provincia": "Burgos",
+   "comunidad": "Castilla y León",
+   "latitud": 42.717,
+   "longitud": -2.704,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "670904",
+   "nombre": "Meseta de Burgos",
+   "provincia": "Burgos",
+   "comunidad": "Castilla y León",
+   "latitud": 42.067,
+   "longitud": -3.796,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "670905",
+   "nombre": "Ibérica de Burgos",
+   "provincia": "Burgos",
+   "comunidad": "Castilla y León",
+   "latitud": 42.119,
+   "longitud": -3.277,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "672401",
+   "nombre": "Cordillera Cantábrica de León",
+   "provincia": "León",
+   "comunidad": "Castilla y León",
+   "latitud": 42.707,
+   "longitud": -5.874,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "672402",
+   "nombre": "Bierzo de León",
+   "provincia": "León",
+   "comunidad": "Castilla y León",
+   "latitud": 42.616,
+   "longitud": -6.668,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "672403",
+   "nombre": "Meseta de León",
+   "provincia": "León",
+   "comunidad": "Castilla y León",
+   "latitud": 42.382,
+   "longitud": -5.555,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "673401",
+   "nombre": "Cordillera Cantábrica de Palencia",
+   "provincia": "Palencia",
+   "comunidad": "Castilla y León",
+   "latitud": 42.822,
+   "longitud": -4.649,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "673402",
+   "nombre": "Meseta de Palencia",
+   "provincia": "Palencia",
+   "comunidad": "Castilla y León",
+   "latitud": 42.327,
+   "longitud": -4.605,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "673701",
+   "nombre": "Meseta de Salamanca",
+   "provincia": "Salamanca",
+   "comunidad": "Castilla y León",
+   "latitud": 40.786,
+   "longitud": -6.002,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "673702",
+   "nombre": "Sistema Central de Salamanca",
+   "provincia": "Salamanca",
+   "comunidad": "Castilla y León",
+   "latitud": 40.577,
+   "longitud": -6.123,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "673703",
+   "nombre": "Sur de Salamanca",
+   "provincia": "Salamanca",
+   "comunidad": "Castilla y León",
+   "latitud": 40.469,
+   "longitud": -5.91,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "674001",
+   "nombre": "Meseta de Segovia",
+   "provincia": "Segovia",
+   "comunidad": "Castilla y León",
+   "latitud": 41.193,
+   "longitud": -4.232,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "674002",
+   "nombre": "Sistema Central de Segovia",
+   "provincia": "Segovia",
+   "comunidad": "Castilla y León",
+   "latitud": 41.052,
+   "longitud": -3.906,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "674201",
+   "nombre": "Ibérica de Soria",
+   "provincia": "Soria",
+   "comunidad": "Castilla y León",
+   "latitud": 41.83,
+   "longitud": -2.474,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "674202",
+   "nombre": "Meseta de Soria",
+   "provincia": "Soria",
+   "comunidad": "Castilla y León",
+   "latitud": 41.457,
+   "longitud": -2.363,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "674203",
+   "nombre": "Sistema Central de Soria",
+   "provincia": "Soria",
+   "comunidad": "Castilla y León",
+   "latitud": 41.298,
+   "longitud": -2.645,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "674701",
+   "nombre": "Meseta de Valladolid",
+   "provincia": "Valladolid",
+   "comunidad": "Castilla y León",
+   "latitud": 41.705,
+   "longitud": -4.691,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "674901",
+   "nombre": "Sanabria",
+   "provincia": "Zamora",
+   "comunidad": "Castilla y León",
+   "latitud": 42.108,
+   "longitud": -6.48,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "674902",
+   "nombre": "Meseta de Zamora",
+   "provincia": "Zamora",
+   "comunidad": "Castilla y León",
+   "latitud": 41.649,
+   "longitud": -5.789,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "680201",
+   "nombre": "La Mancha albaceteña",
+   "provincia": "Albacete",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 39.055,
+   "longitud": -2.074,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "680202",
+   "nombre": "Alcaraz y Segura",
+   "provincia": "Albacete",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 38.447,
+   "longitud": -2.215,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "680203",
+   "nombre": "Hellín y Almansa",
+   "provincia": "Albacete",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 38.688,
+   "longitud": -1.898,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "681301",
+   "nombre": "Montes del norte y Anchuras",
+   "provincia": "Ciudad Real",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 39.25,
+   "longitud": -4.139,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "681302",
+   "nombre": "La Mancha de Ciudad Real",
+   "provincia": "Ciudad Real",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 38.954,
+   "longitud": -3.198,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "681303",
+   "nombre": "Valle del Guadiana",
+   "provincia": "Ciudad Real",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 38.883,
+   "longitud": -4.191,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "681304",
+   "nombre": "Sierras de Alcudia y Madrona",
+   "provincia": "Ciudad Real",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 38.623,
+   "longitud": -4.56,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "681601",
+   "nombre": "Alcarria conquense",
+   "provincia": "Cuenca",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 40.343,
+   "longitud": -2.531,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "681602",
+   "nombre": "Serranía de Cuenca",
+   "provincia": "Cuenca",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 40.102,
+   "longitud": -1.892,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "681603",
+   "nombre": "La Mancha conquense",
+   "provincia": "Cuenca",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 39.765,
+   "longitud": -2.458,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "681901",
+   "nombre": "Serranía de Guadalajara",
+   "provincia": "Guadalajara",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 41.061,
+   "longitud": -2.925,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "681902",
+   "nombre": "Parameras de Molina",
+   "provincia": "Guadalajara",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 40.786,
+   "longitud": -1.847,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "681903",
+   "nombre": "Alcarria de Guadalajara",
+   "provincia": "Guadalajara",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 40.603,
+   "longitud": -2.87,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "684501",
+   "nombre": "Sierra de San Vicente",
+   "provincia": "Toledo",
+   "comunidad": "Castilla - La Mancha",
+   "latitud": 40.188,
+   "longitud": -4.653,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "690801",
+   "nombre": "Prepirineo de Barcelona",
+   "provincia": "Barcelona",
+   "comunidad": "Cataluña",
+   "latitud": 42.089,
+   "longitud": 2.338,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "690802",
+   "nombre": "Depresión central de Barcelona",
+   "provincia": "Barcelona",
+   "comunidad": "Cataluña",
+   "latitud": 41.856,
+   "longitud": 1.984,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "690803",
+   "nombre": "Prelitoral de Barcelona",
+   "provincia": "Barcelona",
+   "comunidad": "Cataluña",
+   "latitud": 41.555,
+   "longitud": 1.867,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "690804",
+   "nombre": "Litoral de Barcelona",
+   "provincia": "Barcelona",
+   "comunidad": "Cataluña",
+   "latitud": 41.469,
+   "longitud": 2.248,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "691701",
+   "nombre": "Pirineo de Girona",
+   "provincia": "Girona",
+   "comunidad": "Cataluña",
+   "latitud": 42.291,
+   "longitud": 2.317,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "691702",
+   "nombre": "Prelitoral de Girona",
+   "provincia": "Girona",
+   "comunidad": "Cataluña",
+   "latitud": 42.061,
+   "longitud": 2.679,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "691703",
+   "nombre": "Ampurdán",
+   "provincia": "Girona",
+   "comunidad": "Cataluña",
+   "latitud": 42.155,
+   "longitud": 2.962,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "691704",
+   "nombre": "Litoral sur de Girona",
+   "provincia": "Girona",
+   "comunidad": "Cataluña",
+   "latitud": 41.765,
+   "longitud": 2.936,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "692501",
+   "nombre": "Valle de Arán",
+   "provincia": "Lleida",
+   "comunidad": "Cataluña",
+   "latitud": 42.724,
+   "longitud": 0.851,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "692502",
+   "nombre": "Pirineo de Lleida",
+   "provincia": "Lleida",
+   "comunidad": "Cataluña",
+   "latitud": 42.39,
+   "longitud": 1.294,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "692503",
+   "nombre": "Depresión central de Lleida",
+   "provincia": "Lleida",
+   "comunidad": "Cataluña",
+   "latitud": 41.711,
+   "longitud": 0.891,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "694301",
+   "nombre": "Depresión central de Tarragona",
+   "provincia": "Tarragona",
+   "comunidad": "Cataluña",
+   "latitud": 41.076,
+   "longitud": 0.369,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "694302",
+   "nombre": "Prelitoral norte de Tarragona",
+   "provincia": "Tarragona",
+   "comunidad": "Cataluña",
+   "latitud": 41.378,
+   "longitud": 1.276,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "694303",
+   "nombre": "Litoral norte de Tarragona",
+   "provincia": "Tarragona",
+   "comunidad": "Cataluña",
+   "latitud": 41.195,
+   "longitud": 1.467,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "694304",
+   "nombre": "Litoral sur de Tarragona",
+   "provincia": "Tarragona",
+   "comunidad": "Cataluña",
+   "latitud": 40.855,
+   "longitud": 0.71,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "694305",
+   "nombre": "Prelitoral sur de Tarragona",
+   "provincia": "Tarragona",
+   "comunidad": "Cataluña",
+   "latitud": 40.987,
+   "longitud": 0.615,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "700601",
+   "nombre": "Vegas del Guadiana",
+   "provincia": "Badajoz",
+   "comunidad": "Extremadura",
+   "latitud": 38.953,
+   "longitud": -6.31,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "700602",
+   "nombre": "La Siberia extremeña",
+   "provincia": "Badajoz",
+   "comunidad": "Extremadura",
+   "latitud": 39.081,
+   "longitud": -5.192,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "700603",
+   "nombre": "Barros y Serena",
+   "provincia": "Badajoz",
+   "comunidad": "Extremadura",
+   "latitud": 38.677,
+   "longitud": -6.016,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "700604",
+   "nombre": "Sur de Badajoz",
+   "provincia": "Badajoz",
+   "comunidad": "Extremadura",
+   "latitud": 38.231,
+   "longitud": -6.23,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "701001",
+   "nombre": "Norte de Cáceres",
+   "provincia": "Cáceres",
+   "comunidad": "Extremadura",
+   "latitud": 40.219,
+   "longitud": -6.317,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "701002",
+   "nombre": "Tajo y Alagón",
+   "provincia": "Cáceres",
+   "comunidad": "Extremadura",
+   "latitud": 39.881,
+   "longitud": -6.156,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "701003",
+   "nombre": "Meseta cacereña",
+   "provincia": "Cáceres",
+   "comunidad": "Extremadura",
+   "latitud": 39.512,
+   "longitud": -6.571,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "701004",
+   "nombre": "Villuercas y Montánchez",
+   "provincia": "Cáceres",
+   "comunidad": "Extremadura",
+   "latitud": 39.426,
+   "longitud": -5.407,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "711501",
+   "nombre": "Noroeste de A Coruña",
+   "provincia": "A Coruña",
+   "comunidad": "Galicia",
+   "latitud": 43.439,
+   "longitud": -8.184,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "711502",
+   "nombre": "Oeste de A Coruña",
+   "provincia": "A Coruña",
+   "comunidad": "Galicia",
+   "latitud": 42.982,
+   "longitud": -9.076,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "711503",
+   "nombre": "Interior de A Coruña",
+   "provincia": "A Coruña",
+   "comunidad": "Galicia",
+   "latitud": 43.17,
+   "longitud": -8.008,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "711504",
+   "nombre": "Suroeste de A Coruña",
+   "provincia": "A Coruña",
+   "comunidad": "Galicia",
+   "latitud": 42.718,
+   "longitud": -8.837,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "712701",
+   "nombre": "A Mariña",
+   "provincia": "Lugo",
+   "comunidad": "Galicia",
+   "latitud": 43.505,
+   "longitud": -7.3,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "712702",
+   "nombre": "Centro de Lugo",
+   "provincia": "Lugo",
+   "comunidad": "Galicia",
+   "latitud": 43.116,
+   "longitud": -7.593,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "712703",
+   "nombre": "Montaña de Lugo",
+   "provincia": "Lugo",
+   "comunidad": "Galicia",
+   "latitud": 42.918,
+   "longitud": -7.091,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "712704",
+   "nombre": "Sur de Lugo",
+   "provincia": "Lugo",
+   "comunidad": "Galicia",
+   "latitud": 42.552,
+   "longitud": -7.581,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "713201",
+   "nombre": "Noroeste de Ourense",
+   "provincia": "Ourense",
+   "comunidad": "Galicia",
+   "latitud": 42.452,
+   "longitud": -8.057,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "713202",
+   "nombre": "Miño de Ourense",
+   "provincia": "Ourense",
+   "comunidad": "Galicia",
+   "latitud": 42.255,
+   "longitud": -8.103,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "713203",
+   "nombre": "Sur de Ourense",
+   "provincia": "Ourense",
+   "comunidad": "Galicia",
+   "latitud": 42.06,
+   "longitud": -7.68,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "713204",
+   "nombre": "Montaña de Ourense",
+   "provincia": "Ourense",
+   "comunidad": "Galicia",
+   "latitud": 42.179,
+   "longitud": -7.149,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "713205",
+   "nombre": "Valdeorras",
+   "provincia": "Ourense",
+   "comunidad": "Galicia",
+   "latitud": 42.425,
+   "longitud": -7.026,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "713601",
+   "nombre": "Rias Baixas",
+   "provincia": "Pontevedra",
+   "comunidad": "Galicia",
+   "latitud": 42.353,
+   "longitud": -8.605,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "722801",
+   "nombre": "Sierra de Madrid",
+   "provincia": "Madrid",
+   "comunidad": "Comunidad de Madrid",
+   "latitud": 40.787,
+   "longitud": -3.736,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "722802",
+   "nombre": "Metropolitana y Henares",
+   "provincia": "Madrid",
+   "comunidad": "Comunidad de Madrid",
+   "latitud": 40.471,
+   "longitud": -3.567,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "722803",
+   "nombre": "Sur, Vegas y Oeste",
+   "provincia": "Madrid",
+   "comunidad": "Comunidad de Madrid",
+   "latitud": 40.207,
+   "longitud": -3.504,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "733001",
+   "nombre": "Altiplano de Murcia",
+   "provincia": "Murcia",
+   "comunidad": "Región de Murcia",
+   "latitud": 38.519,
+   "longitud": -1.256,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "733002",
+   "nombre": "Noroeste de Murcia",
+   "provincia": "Murcia",
+   "comunidad": "Región de Murcia",
+   "latitud": 38.119,
+   "longitud": -1.941,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "733003",
+   "nombre": "Vega del Segura",
+   "provincia": "Murcia",
+   "comunidad": "Región de Murcia",
+   "latitud": 38.062,
+   "longitud": -1.312,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "733004",
+   "nombre": "Valle del Guadalentín, Lorca y Águilas",
+   "provincia": "Murcia",
+   "comunidad": "Región de Murcia",
+   "latitud": 37.677,
+   "longitud": -1.733,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "733005",
+   "nombre": "Campo de Cartagena y Mazarrón",
+   "provincia": "Murcia",
+   "comunidad": "Región de Murcia",
+   "latitud": 37.701,
+   "longitud": -1.118,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "743101",
+   "nombre": "Vertiente cantábrica de Navarra",
+   "provincia": "Navarra",
+   "comunidad": "Comunidad Foral de Navarra",
+   "latitud": 43.176,
+   "longitud": -1.66,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "743102",
+   "nombre": "Centro de Navarra",
+   "provincia": "Navarra",
+   "comunidad": "Comunidad Foral de Navarra",
+   "latitud": 42.695,
+   "longitud": -1.675,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "743103",
+   "nombre": "Pirineo navarro",
+   "provincia": "Navarra",
+   "comunidad": "Comunidad Foral de Navarra",
+   "latitud": 42.909,
+   "longitud": -1.184,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "743104",
+   "nombre": "Ribera del Ebro de Navarra",
+   "provincia": "Navarra",
+   "comunidad": "Comunidad Foral de Navarra",
+   "latitud": 42.263,
+   "longitud": -1.633,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "750101",
+   "nombre": "Cuenca del Nervión",
+   "provincia": "Araba/Álava",
+   "comunidad": "País Vasco",
+   "latitud": 43.062,
+   "longitud": -3.029,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "750102",
+   "nombre": "Llanada alavesa",
+   "provincia": "Araba/Álava",
+   "comunidad": "País Vasco",
+   "latitud": 42.792,
+   "longitud": -2.501,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "750103",
+   "nombre": "Rioja alavesa",
+   "provincia": "Araba/Álava",
+   "comunidad": "País Vasco",
+   "latitud": 42.576,
+   "longitud": -2.571,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "752001",
+   "nombre": "Gipuzkoa litoral",
+   "provincia": "Gipuzkoa",
+   "comunidad": "País Vasco",
+   "latitud": 43.286,
+   "longitud": -1.968,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "752002",
+   "nombre": "Gipuzkoa interior",
+   "provincia": "Gipuzkoa",
+   "comunidad": "País Vasco",
+   "latitud": 43.083,
+   "longitud": -2.264,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "754801",
+   "nombre": "Bizkaia litoral",
+   "provincia": "Bizkaia",
+   "comunidad": "País Vasco",
+   "latitud": 43.333,
+   "longitud": -2.719,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "754802",
+   "nombre": "Bizkaia interior",
+   "provincia": "Bizkaia",
+   "comunidad": "País Vasco",
+   "latitud": 43.18,
+   "longitud": -2.727,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "770301",
+   "nombre": "Litoral norte de Alicante",
+   "provincia": "Alacant/Alicante",
+   "comunidad": "Comunitat Valenciana",
+   "latitud": 38.735,
+   "longitud": -0.153,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "770302",
+   "nombre": "Interior de Alicante",
+   "provincia": "Alacant/Alicante",
+   "comunidad": "Comunitat Valenciana",
+   "latitud": 38.55,
+   "longitud": -0.703,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "770303",
+   "nombre": "Litoral sur de Alicante",
+   "provincia": "Alacant/Alicante",
+   "comunidad": "Comunitat Valenciana",
+   "latitud": 38.265,
+   "longitud": -0.742,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "771201",
+   "nombre": "Interior norte de Castellón",
+   "provincia": "Castelló/Castellón",
+   "comunidad": "Comunitat Valenciana",
+   "latitud": 40.545,
+   "longitud": -0.095,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "771202",
+   "nombre": "Litoral norte de Castellón",
+   "provincia": "Castelló/Castellón",
+   "comunidad": "Comunitat Valenciana",
+   "latitud": 40.471,
+   "longitud": 0.286,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "771203",
+   "nombre": "Interior sur de Castellón",
+   "provincia": "Castelló/Castellón",
+   "comunidad": "Comunitat Valenciana",
+   "latitud": 40.05,
+   "longitud": -0.472,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "771204",
+   "nombre": "Litoral sur de Castellón",
+   "provincia": "Castelló/Castellón",
+   "comunidad": "Comunitat Valenciana",
+   "latitud": 40.1,
+   "longitud": 0.002,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "774601",
+   "nombre": "Interior norte de Valencia",
+   "provincia": "València/Valencia",
+   "comunidad": "Comunitat Valenciana",
+   "latitud": 39.637,
+   "longitud": -1.084,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "774602",
+   "nombre": "Litoral norte de Valencia",
+   "provincia": "València/Valencia",
+   "comunidad": "Comunitat Valenciana",
+   "latitud": 39.568,
+   "longitud": -0.524,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "774603",
+   "nombre": "Interior sur de Valencia",
+   "provincia": "València/Valencia",
+   "comunidad": "Comunitat Valenciana",
+   "latitud": 39.013,
+   "longitud": -0.773,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "774604",
+   "nombre": "Litoral sur de Valencia",
+   "provincia": "València/Valencia",
+   "comunidad": "Comunitat Valenciana",
+   "latitud": 39.123,
+   "longitud": -0.455,
+   "umbrales_lluvia_12h_mm": [
+    60,
+    100,
+    180
+   ],
+   "umbrales_lluvia_1h_mm": [
+    20,
+    40,
+    90
+   ]
+  },
+  {
+   "codigo": "785101",
+   "nombre": "Ceuta",
+   "provincia": "Ceuta",
+   "comunidad": "Ciudad de Ceuta",
+   "latitud": 35.893,
+   "longitud": -5.351,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  },
+  {
+   "codigo": "795201",
+   "nombre": "Melilla",
+   "provincia": "Melilla",
+   "comunidad": "Ciudad de Melilla",
+   "latitud": 35.292,
+   "longitud": -2.949,
+   "umbrales_lluvia_12h_mm": [
+    40,
+    80,
+    120
+   ],
+   "umbrales_lluvia_1h_mm": [
+    15,
+    30,
+    60
+   ]
+  }
+ ]
+}

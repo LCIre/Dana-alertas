@@ -1,4 +1,4 @@
-"""Programa principal: descarga datos, calcula el riesgo por zona y dia y escribe docs/index.html y docs/resultado.json.
+"""Programa principal: descarga datos, calcula el riesgo por zona y día y escribe docs/index.html y docs/resultado.json.
 
 Uso (desde la carpeta del repositorio):  python -m src.dana_alertas.prevision_hoy"""
 import json
@@ -7,53 +7,42 @@ from pathlib import Path
 
 from . import configuracion as cfg
 from . import datos, informe
-from .riesgo import DatosZona, evaluar_zona, NIVELES
+from .calculo import prevision_de_un_dia
+from .riesgo import evaluar_zona, NIVELES
+from .zonas import Zona, cargar_zonas
 
 
-def lluvia_acumulada_24h(lluvia_por_hora: list, hora_inicio: int) -> float:
-    """Suma la lluvia de 24 horas seguidas a partir de la hora indicada (los datos faltantes cuentan 0)."""
-    return sum(valor or 0 for valor in lluvia_por_hora[hora_inicio:hora_inicio + 24])
-
-
-def _maximo_en_ventana(valores: list, hora_inicio: int):
-    ventana = [v for v in valores[hora_inicio:hora_inicio + 24] if v is not None]
-    return max(ventana) if ventana else None
-
-
-def _primero(lista, indice):
-    return lista[indice] if lista and indice < len(lista) else None
-
-
-def calcular() -> list[dict]:
-    """Devuelve una fila por zona y dia con el resultado ya evaluado."""
-    prevision = datos.descargar_prevision()
-    caudal = datos.descargar_caudal()
-    mar = datos.descargar_temperatura_mar()
+def calcular(zonas: list[Zona]) -> list[dict]:
+    """Devuelve una fila por zona y día con el resultado ya evaluado."""
+    prevision = datos.descargar_prevision(zonas)
+    caudal = datos.descargar_caudal(zonas)
+    mar = datos.descargar_temperatura_mar(zonas)
     filas = []
-    for zona, horario in prevision.items():
+    for zona in zonas:
+        horario = prevision.get(zona.codigo)
+        if not horario or "time" not in horario:
+            continue
         fechas = horario["time"]
         for dia in range(cfg.DIAS_DE_PREVISION):
-            hora_inicio = dia * 24
-            if hora_inicio + 24 > len(fechas):
+            if dia * 24 + 24 > len(fechas):
                 break
-            diario_caudal = caudal.get(zona, {})
-            entrada = DatosZona(
-                lluvia_24h_mm=lluvia_acumulada_24h(horario["precipitation"], hora_inicio),
-                humedad_suelo=_primero(horario["soil_moisture_0_to_7cm"][hora_inicio:hora_inicio + 24], 0),
-                cape=_maximo_en_ventana(horario["cape"], hora_inicio),
-                caudal_previsto=_primero(diario_caudal.get("river_discharge"), dia),
-                caudal_medio=_primero(diario_caudal.get("river_discharge_mean"), dia),
-                temperatura_mar=_primero(mar.get(zona, {}).get("sea_surface_temperature"), 0),
-            )
-            resultado = evaluar_zona(entrada)
-            filas.append({"zona": zona, "fecha": fechas[hora_inicio][:10], "lluvia_24h_mm": round(entrada.lluvia_24h_mm, 1),
+            entrada = prevision_de_un_dia(
+                horario, dia, caudal.get(zona.codigo, {}),
+                mar.get(zona.codigo, {}).get("sea_surface_temperature", []), cfg.VENTANA_AEMET_HORAS)
+            resultado = evaluar_zona(zona, entrada)
+            filas.append({"codigo": zona.codigo, "zona": f"{zona.nombre} ({zona.provincia})",
+                          "fecha": fechas[dia * 24][:10],
+                          "lluvia_24h_mm": round(entrada.lluvia_24h_mm, 1),
+                          "lluvia_max_12h_mm": round(entrada.lluvia_max_12h_mm, 1),
+                          "lluvia_max_1h_mm": round(entrada.lluvia_max_1h_mm, 1),
                           "nivel_lluvia": resultado.nivel_lluvia, "nivel": resultado.nivel_final,
                           "agravantes": resultado.agravantes})
     return filas
 
 
 def principal() -> None:
-    filas = calcular()
+    zonas = cargar_zonas()
+    filas = calcular(zonas)
     carpeta = Path("docs")
     carpeta.mkdir(exist_ok=True)
     actualizado = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -61,7 +50,7 @@ def principal() -> None:
                                                        ensure_ascii=False, indent=1), encoding="utf-8")
     (carpeta / "index.html").write_text(informe.crear_html(filas, actualizado), encoding="utf-8")
     peor = max((NIVELES.index(f["nivel"]) for f in filas), default=0)
-    print(f"Listo. Peor nivel: {NIVELES[peor]}. Zonas: {len(cfg.ZONAS)}.")
+    print(f"Listo. Peor nivel: {NIVELES[peor]}. Zonas: {len(zonas)}.")
 
 
 if __name__ == "__main__":

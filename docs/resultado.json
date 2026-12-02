@@ -1,658 +1,5794 @@
 {
- "actualizado": "2026-12-02 14:12 UTC",
+ "actualizado": "2026-12-02 17:26 UTC",
  "filas": [
   {
-   "zona": "Valencia",
+   "codigo": "610401",
+   "zona": "Valle del Almanzora y Los Vélez (Almería)",
    "fecha": "2026-12-02",
    "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
    "nivel_lluvia": "SIN AVISO",
    "nivel": "SIN AVISO",
    "agravantes": []
   },
   {
-   "zona": "Valencia",
+   "codigo": "610401",
+   "zona": "Valle del Almanzora y Los Vélez (Almería)",
    "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
+   "lluvia_24h_mm": 0.7,
+   "lluvia_max_12h_mm": 0.6,
+   "lluvia_max_1h_mm": 0.1,
    "nivel_lluvia": "SIN AVISO",
    "nivel": "SIN AVISO",
    "agravantes": []
   },
   {
-   "zona": "Valencia",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Alicante",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0.0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Alicante",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0.2,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Alicante",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Castellon",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0.1,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Castellon",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0.6,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Castellon",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0.2,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Murcia",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Murcia",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0.1,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Murcia",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0.1,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Almeria",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Almeria",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0.2,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Almeria",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Granada",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Granada",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Granada",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Malaga",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Malaga",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Malaga",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Cadiz",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Cadiz",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Cadiz",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Sevilla",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Sevilla",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Sevilla",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Badajoz",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Badajoz",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Badajoz",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Madrid",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Madrid",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Madrid",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Toledo",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Toledo",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Toledo",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0.2,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Cuenca",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Cuenca",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Cuenca",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Albacete",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Albacete",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Albacete",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0.2,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Zaragoza",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Zaragoza",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Zaragoza",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Barcelona",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0.1,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Barcelona",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0.1,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Barcelona",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0.3,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Girona",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Girona",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Girona",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Tarragona",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0.3,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Tarragona",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0.5,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Tarragona",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0.1,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Valladolid",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0.0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Valladolid",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Valladolid",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Salamanca",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Salamanca",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Salamanca",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Burgos",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Burgos",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Burgos",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Bilbao",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Bilbao",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Bilbao",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Santander",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Santander",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "Santander",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": []
-  },
-  {
-   "zona": "A Coruna",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0.3,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "A Coruna",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0.2,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "A Coruna",
+   "codigo": "610401",
+   "zona": "Valle del Almanzora y Los Vélez (Almería)",
    "fecha": "2026-12-04",
    "lluvia_24h_mm": 0.4,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Vigo",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Vigo",
-   "fecha": "2026-12-03",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Vigo",
-   "fecha": "2026-12-04",
-   "lluvia_24h_mm": 0,
-   "nivel_lluvia": "SIN AVISO",
-   "nivel": "SIN AVISO",
-   "agravantes": [
-    "suelo muy humedo"
-   ]
-  },
-  {
-   "zona": "Palma",
-   "fecha": "2026-12-02",
-   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0.4,
+   "lluvia_max_1h_mm": 0.1,
    "nivel_lluvia": "SIN AVISO",
    "nivel": "SIN AVISO",
    "agravantes": []
   },
   {
-   "zona": "Palma",
-   "fecha": "2026-12-03",
+   "codigo": "610402",
+   "zona": "Nacimiento y Campo de Tabernas (Almería)",
+   "fecha": "2026-12-02",
    "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
    "nivel_lluvia": "SIN AVISO",
    "nivel": "SIN AVISO",
    "agravantes": []
   },
   {
-   "zona": "Palma",
+   "codigo": "610402",
+   "zona": "Nacimiento y Campo de Tabernas (Almería)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "610402",
+   "zona": "Nacimiento y Campo de Tabernas (Almería)",
    "fecha": "2026-12-04",
    "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "610403",
+   "zona": "Poniente y Almería Capital (Almería)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "610403",
+   "zona": "Poniente y Almería Capital (Almería)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "610403",
+   "zona": "Poniente y Almería Capital (Almería)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "610404",
+   "zona": "Levante almeriense (Almería)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "610404",
+   "zona": "Levante almeriense (Almería)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "610404",
+   "zona": "Levante almeriense (Almería)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611101",
+   "zona": "Grazalema (Cádiz)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611101",
+   "zona": "Grazalema (Cádiz)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611101",
+   "zona": "Grazalema (Cádiz)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": -0.1,
+   "lluvia_max_12h_mm": 0.0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611102",
+   "zona": "Campiña gaditana (Cádiz)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611102",
+   "zona": "Campiña gaditana (Cádiz)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611102",
+   "zona": "Campiña gaditana (Cádiz)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611103",
+   "zona": "Litoral gaditano (Cádiz)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611103",
+   "zona": "Litoral gaditano (Cádiz)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611103",
+   "zona": "Litoral gaditano (Cádiz)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611104",
+   "zona": "Estrecho (Cádiz)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 3.1,
+   "lluvia_max_12h_mm": 2.5,
+   "lluvia_max_1h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611104",
+   "zona": "Estrecho (Cádiz)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 4.9,
+   "lluvia_max_12h_mm": 4.5,
+   "lluvia_max_1h_mm": 0.5,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "611104",
+   "zona": "Estrecho (Cádiz)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 1.9,
+   "lluvia_max_12h_mm": 1.7,
+   "lluvia_max_1h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "611401",
+   "zona": "Sierra y Pedroches (Córdoba)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611401",
+   "zona": "Sierra y Pedroches (Córdoba)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611401",
+   "zona": "Sierra y Pedroches (Córdoba)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611402",
+   "zona": "Campiña cordobesa (Córdoba)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611402",
+   "zona": "Campiña cordobesa (Córdoba)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611402",
+   "zona": "Campiña cordobesa (Córdoba)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611403",
+   "zona": "Subbética cordobesa (Córdoba)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611403",
+   "zona": "Subbética cordobesa (Córdoba)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611403",
+   "zona": "Subbética cordobesa (Córdoba)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611801",
+   "zona": "Cuenca del Genil (Granada)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611801",
+   "zona": "Cuenca del Genil (Granada)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611801",
+   "zona": "Cuenca del Genil (Granada)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611802",
+   "zona": "Guadix y Baza (Granada)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611802",
+   "zona": "Guadix y Baza (Granada)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611802",
+   "zona": "Guadix y Baza (Granada)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611803",
+   "zona": "Nevada y Alpujarras (Granada)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611803",
+   "zona": "Nevada y Alpujarras (Granada)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611803",
+   "zona": "Nevada y Alpujarras (Granada)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611804",
+   "zona": "Costa granadina (Granada)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611804",
+   "zona": "Costa granadina (Granada)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "611804",
+   "zona": "Costa granadina (Granada)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612101",
+   "zona": "Aracena (Huelva)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612101",
+   "zona": "Aracena (Huelva)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612101",
+   "zona": "Aracena (Huelva)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612102",
+   "zona": "Andévalo y Condado (Huelva)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612102",
+   "zona": "Andévalo y Condado (Huelva)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612102",
+   "zona": "Andévalo y Condado (Huelva)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612103",
+   "zona": "Litoral de Huelva (Huelva)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612103",
+   "zona": "Litoral de Huelva (Huelva)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612103",
+   "zona": "Litoral de Huelva (Huelva)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612301",
+   "zona": "Morena y Condado (Jaén)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612301",
+   "zona": "Morena y Condado (Jaén)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612301",
+   "zona": "Morena y Condado (Jaén)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612302",
+   "zona": "Cazorla y Segura (Jaén)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612302",
+   "zona": "Cazorla y Segura (Jaén)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612302",
+   "zona": "Cazorla y Segura (Jaén)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612303",
+   "zona": "Valle del Guadalquivir de Jaén (Jaén)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612303",
+   "zona": "Valle del Guadalquivir de Jaén (Jaén)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612303",
+   "zona": "Valle del Guadalquivir de Jaén (Jaén)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612304",
+   "zona": "Capital y Montes de Jaén (Jaén)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612304",
+   "zona": "Capital y Montes de Jaén (Jaén)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612304",
+   "zona": "Capital y Montes de Jaén (Jaén)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612901",
+   "zona": "Antequera (Málaga)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612901",
+   "zona": "Antequera (Málaga)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612901",
+   "zona": "Antequera (Málaga)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612902",
+   "zona": "Ronda (Málaga)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612902",
+   "zona": "Ronda (Málaga)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612902",
+   "zona": "Ronda (Málaga)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612903",
+   "zona": "Sol y Guadalhorce (Málaga)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612903",
+   "zona": "Sol y Guadalhorce (Málaga)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612903",
+   "zona": "Sol y Guadalhorce (Málaga)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612904",
+   "zona": "Axarquía (Málaga)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612904",
+   "zona": "Axarquía (Málaga)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "612904",
+   "zona": "Axarquía (Málaga)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "614101",
+   "zona": "Sierra norte de Sevilla (Sevilla)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "614101",
+   "zona": "Sierra norte de Sevilla (Sevilla)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "614101",
+   "zona": "Sierra norte de Sevilla (Sevilla)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "614102",
+   "zona": "Campiña sevillana (Sevilla)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "614102",
+   "zona": "Campiña sevillana (Sevilla)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "614102",
+   "zona": "Campiña sevillana (Sevilla)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "614103",
+   "zona": "Sierra sur de Sevilla (Sevilla)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "614103",
+   "zona": "Sierra sur de Sevilla (Sevilla)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "614103",
+   "zona": "Sierra sur de Sevilla (Sevilla)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "622201",
+   "zona": "Pirineo oscense (Huesca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "622201",
+   "zona": "Pirineo oscense (Huesca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "622201",
+   "zona": "Pirineo oscense (Huesca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "622202",
+   "zona": "Centro de Huesca (Huesca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "622202",
+   "zona": "Centro de Huesca (Huesca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "622202",
+   "zona": "Centro de Huesca (Huesca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "622203",
+   "zona": "Sur de Huesca (Huesca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "622203",
+   "zona": "Sur de Huesca (Huesca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "622203",
+   "zona": "Sur de Huesca (Huesca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "624401",
+   "zona": "Albarracín y Jiloca (Teruel)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "624401",
+   "zona": "Albarracín y Jiloca (Teruel)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "624401",
+   "zona": "Albarracín y Jiloca (Teruel)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "624402",
+   "zona": "Gúdar y Maestrazgo (Teruel)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "624402",
+   "zona": "Gúdar y Maestrazgo (Teruel)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "624402",
+   "zona": "Gúdar y Maestrazgo (Teruel)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "624403",
+   "zona": "Bajo Aragón de Teruel (Teruel)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "624403",
+   "zona": "Bajo Aragón de Teruel (Teruel)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "624403",
+   "zona": "Bajo Aragón de Teruel (Teruel)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "625001",
+   "zona": "Cinco Villas de Zaragoza (Zaragoza)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "625001",
+   "zona": "Cinco Villas de Zaragoza (Zaragoza)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "625001",
+   "zona": "Cinco Villas de Zaragoza (Zaragoza)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "625002",
+   "zona": "Ibérica zaragozana (Zaragoza)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "625002",
+   "zona": "Ibérica zaragozana (Zaragoza)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "625002",
+   "zona": "Ibérica zaragozana (Zaragoza)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "625003",
+   "zona": "Ribera del Ebro de Zaragoza (Zaragoza)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "625003",
+   "zona": "Ribera del Ebro de Zaragoza (Zaragoza)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "625003",
+   "zona": "Ribera del Ebro de Zaragoza (Zaragoza)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "633301",
+   "zona": "Litoral occidental asturiano (Asturias)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "633301",
+   "zona": "Litoral occidental asturiano (Asturias)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "633301",
+   "zona": "Litoral occidental asturiano (Asturias)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "633302",
+   "zona": "Litoral oriental asturiano (Asturias)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "633302",
+   "zona": "Litoral oriental asturiano (Asturias)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "633302",
+   "zona": "Litoral oriental asturiano (Asturias)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "633303",
+   "zona": "Suroccidental asturiana (Asturias)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "633303",
+   "zona": "Suroccidental asturiana (Asturias)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "633303",
+   "zona": "Suroccidental asturiana (Asturias)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "633304",
+   "zona": "Central y Valles Mineros (Asturias)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "633304",
+   "zona": "Central y Valles Mineros (Asturias)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "633304",
+   "zona": "Central y Valles Mineros (Asturias)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "633305",
+   "zona": "Cordillera y Picos de Europa (Asturias)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "633305",
+   "zona": "Cordillera y Picos de Europa (Asturias)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "633305",
+   "zona": "Cordillera y Picos de Europa (Asturias)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "645401",
+   "zona": "Sierra Tramontana (Mallorca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645401",
+   "zona": "Sierra Tramontana (Mallorca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645401",
+   "zona": "Sierra Tramontana (Mallorca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": -0.1,
+   "lluvia_max_12h_mm": 0.0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645402",
+   "zona": "Norte y nordeste de Mallorca (Mallorca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645402",
+   "zona": "Norte y nordeste de Mallorca (Mallorca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645402",
+   "zona": "Norte y nordeste de Mallorca (Mallorca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": -0.1,
+   "lluvia_max_12h_mm": 0.0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645403",
+   "zona": "Interior de Mallorca (Mallorca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645403",
+   "zona": "Interior de Mallorca (Mallorca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645403",
+   "zona": "Interior de Mallorca (Mallorca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": -0.1,
+   "lluvia_max_12h_mm": 0.0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645404",
+   "zona": "Sur de Mallorca (Mallorca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645404",
+   "zona": "Sur de Mallorca (Mallorca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645404",
+   "zona": "Sur de Mallorca (Mallorca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645405",
+   "zona": "Levante mallorquín (Mallorca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645405",
+   "zona": "Levante mallorquín (Mallorca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645405",
+   "zona": "Levante mallorquín (Mallorca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645501",
+   "zona": "Menorca (Menorca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645501",
+   "zona": "Menorca (Menorca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "645501",
+   "zona": "Menorca (Menorca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "659001",
+   "zona": "Norte de Gran Canaria (Gran Canaria)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.0,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "659001",
+   "zona": "Norte de Gran Canaria (Gran Canaria)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.4,
+   "lluvia_max_12h_mm": 0.4,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "659001",
+   "zona": "Norte de Gran Canaria (Gran Canaria)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.4,
+   "lluvia_max_12h_mm": 0.4,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "659003",
+   "zona": "Cumbres de Gran Canaria (Gran Canaria)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "659003",
+   "zona": "Cumbres de Gran Canaria (Gran Canaria)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "659003",
+   "zona": "Cumbres de Gran Canaria (Gran Canaria)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.5,
+   "lluvia_max_12h_mm": 0.5,
+   "lluvia_max_1h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "659004",
+   "zona": "Este, sur y oeste de Gran Canaria (Gran Canaria)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.0,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "659004",
+   "zona": "Este, sur y oeste de Gran Canaria (Gran Canaria)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.4,
+   "lluvia_max_12h_mm": 0.4,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "659004",
+   "zona": "Este, sur y oeste de Gran Canaria (Gran Canaria)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.4,
+   "lluvia_max_12h_mm": 0.4,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "659101",
+   "zona": "Lanzarote (Lanzarote)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "659101",
+   "zona": "Lanzarote (Lanzarote)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "659101",
+   "zona": "Lanzarote (Lanzarote)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "659201",
+   "zona": "Fuerteventura (Fuerteventura)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "659201",
+   "zona": "Fuerteventura (Fuerteventura)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "659201",
+   "zona": "Fuerteventura (Fuerteventura)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "mar caliente"
+   ]
+  },
+  {
+   "codigo": "663901",
+   "zona": "Litoral cántabro (Cantabria)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "663901",
+   "zona": "Litoral cántabro (Cantabria)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.5,
+   "lluvia_max_12h_mm": 0.5,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "663901",
+   "zona": "Litoral cántabro (Cantabria)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "663902",
+   "zona": "Liébana (Cantabria)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "663902",
+   "zona": "Liébana (Cantabria)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "663902",
+   "zona": "Liébana (Cantabria)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "663903",
+   "zona": "Centro y valle de Villaverde (Cantabria)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "663903",
+   "zona": "Centro y valle de Villaverde (Cantabria)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "663903",
+   "zona": "Centro y valle de Villaverde (Cantabria)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "663904",
+   "zona": "Cantabria del Ebro (Cantabria)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "663904",
+   "zona": "Cantabria del Ebro (Cantabria)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "663904",
+   "zona": "Cantabria del Ebro (Cantabria)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "670501",
+   "zona": "Meseta de Ávila (Ávila)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670501",
+   "zona": "Meseta de Ávila (Ávila)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670501",
+   "zona": "Meseta de Ávila (Ávila)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670502",
+   "zona": "Sistema Central de Ávila (Ávila)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670502",
+   "zona": "Sistema Central de Ávila (Ávila)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670502",
+   "zona": "Sistema Central de Ávila (Ávila)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": -0.1,
+   "lluvia_max_12h_mm": 0.0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670503",
+   "zona": "Sur de Ávila (Ávila)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "670503",
+   "zona": "Sur de Ávila (Ávila)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "670503",
+   "zona": "Sur de Ávila (Ávila)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "670901",
+   "zona": "Cordillera Cantábrica de Burgos (Burgos)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670901",
+   "zona": "Cordillera Cantábrica de Burgos (Burgos)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670901",
+   "zona": "Cordillera Cantábrica de Burgos (Burgos)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670902",
+   "zona": "Norte de Burgos (Burgos)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "670902",
+   "zona": "Norte de Burgos (Burgos)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670902",
+   "zona": "Norte de Burgos (Burgos)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670903",
+   "zona": "Condado de Treviño (Burgos)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "670903",
+   "zona": "Condado de Treviño (Burgos)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670903",
+   "zona": "Condado de Treviño (Burgos)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670904",
+   "zona": "Meseta de Burgos (Burgos)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "670904",
+   "zona": "Meseta de Burgos (Burgos)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670904",
+   "zona": "Meseta de Burgos (Burgos)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "670905",
+   "zona": "Ibérica de Burgos (Burgos)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "670905",
+   "zona": "Ibérica de Burgos (Burgos)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "670905",
+   "zona": "Ibérica de Burgos (Burgos)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "672401",
+   "zona": "Cordillera Cantábrica de León (León)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "672401",
+   "zona": "Cordillera Cantábrica de León (León)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "672401",
+   "zona": "Cordillera Cantábrica de León (León)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "672402",
+   "zona": "Bierzo de León (León)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "672402",
+   "zona": "Bierzo de León (León)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "672402",
+   "zona": "Bierzo de León (León)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "672403",
+   "zona": "Meseta de León (León)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.3,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "672403",
+   "zona": "Meseta de León (León)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "672403",
+   "zona": "Meseta de León (León)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "673401",
+   "zona": "Cordillera Cantábrica de Palencia (Palencia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "673401",
+   "zona": "Cordillera Cantábrica de Palencia (Palencia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "673401",
+   "zona": "Cordillera Cantábrica de Palencia (Palencia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "673402",
+   "zona": "Meseta de Palencia (Palencia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.0,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "673402",
+   "zona": "Meseta de Palencia (Palencia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "673402",
+   "zona": "Meseta de Palencia (Palencia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": -0.1,
+   "lluvia_max_12h_mm": 0.0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "673701",
+   "zona": "Meseta de Salamanca (Salamanca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "673701",
+   "zona": "Meseta de Salamanca (Salamanca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "673701",
+   "zona": "Meseta de Salamanca (Salamanca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "673702",
+   "zona": "Sistema Central de Salamanca (Salamanca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "673702",
+   "zona": "Sistema Central de Salamanca (Salamanca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "673702",
+   "zona": "Sistema Central de Salamanca (Salamanca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "673703",
+   "zona": "Sur de Salamanca (Salamanca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "673703",
+   "zona": "Sur de Salamanca (Salamanca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "673703",
+   "zona": "Sur de Salamanca (Salamanca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "674001",
+   "zona": "Meseta de Segovia (Segovia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674001",
+   "zona": "Meseta de Segovia (Segovia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674001",
+   "zona": "Meseta de Segovia (Segovia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674002",
+   "zona": "Sistema Central de Segovia (Segovia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674002",
+   "zona": "Sistema Central de Segovia (Segovia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674002",
+   "zona": "Sistema Central de Segovia (Segovia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674201",
+   "zona": "Ibérica de Soria (Soria)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674201",
+   "zona": "Ibérica de Soria (Soria)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674201",
+   "zona": "Ibérica de Soria (Soria)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674202",
+   "zona": "Meseta de Soria (Soria)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674202",
+   "zona": "Meseta de Soria (Soria)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674202",
+   "zona": "Meseta de Soria (Soria)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674203",
+   "zona": "Sistema Central de Soria (Soria)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674203",
+   "zona": "Sistema Central de Soria (Soria)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674203",
+   "zona": "Sistema Central de Soria (Soria)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674701",
+   "zona": "Meseta de Valladolid (Valladolid)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.0,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674701",
+   "zona": "Meseta de Valladolid (Valladolid)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674701",
+   "zona": "Meseta de Valladolid (Valladolid)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674901",
+   "zona": "Sanabria (Zamora)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "674901",
+   "zona": "Sanabria (Zamora)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "674901",
+   "zona": "Sanabria (Zamora)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "674902",
+   "zona": "Meseta de Zamora (Zamora)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "674902",
+   "zona": "Meseta de Zamora (Zamora)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "674902",
+   "zona": "Meseta de Zamora (Zamora)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "680201",
+   "zona": "La Mancha albaceteña (Albacete)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "680201",
+   "zona": "La Mancha albaceteña (Albacete)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "680201",
+   "zona": "La Mancha albaceteña (Albacete)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "680202",
+   "zona": "Alcaraz y Segura (Albacete)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "680202",
+   "zona": "Alcaraz y Segura (Albacete)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "680202",
+   "zona": "Alcaraz y Segura (Albacete)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "680203",
+   "zona": "Hellín y Almansa (Albacete)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "680203",
+   "zona": "Hellín y Almansa (Albacete)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "680203",
+   "zona": "Hellín y Almansa (Albacete)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681301",
+   "zona": "Montes del norte y Anchuras (Ciudad Real)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681301",
+   "zona": "Montes del norte y Anchuras (Ciudad Real)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681301",
+   "zona": "Montes del norte y Anchuras (Ciudad Real)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681302",
+   "zona": "La Mancha de Ciudad Real (Ciudad Real)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681302",
+   "zona": "La Mancha de Ciudad Real (Ciudad Real)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681302",
+   "zona": "La Mancha de Ciudad Real (Ciudad Real)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681303",
+   "zona": "Valle del Guadiana (Ciudad Real)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681303",
+   "zona": "Valle del Guadiana (Ciudad Real)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681303",
+   "zona": "Valle del Guadiana (Ciudad Real)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681304",
+   "zona": "Sierras de Alcudia y Madrona (Ciudad Real)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681304",
+   "zona": "Sierras de Alcudia y Madrona (Ciudad Real)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681304",
+   "zona": "Sierras de Alcudia y Madrona (Ciudad Real)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681601",
+   "zona": "Alcarria conquense (Cuenca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681601",
+   "zona": "Alcarria conquense (Cuenca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681601",
+   "zona": "Alcarria conquense (Cuenca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681602",
+   "zona": "Serranía de Cuenca (Cuenca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681602",
+   "zona": "Serranía de Cuenca (Cuenca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681602",
+   "zona": "Serranía de Cuenca (Cuenca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681603",
+   "zona": "La Mancha conquense (Cuenca)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681603",
+   "zona": "La Mancha conquense (Cuenca)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681603",
+   "zona": "La Mancha conquense (Cuenca)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681901",
+   "zona": "Serranía de Guadalajara (Guadalajara)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681901",
+   "zona": "Serranía de Guadalajara (Guadalajara)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681901",
+   "zona": "Serranía de Guadalajara (Guadalajara)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681902",
+   "zona": "Parameras de Molina (Guadalajara)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681902",
+   "zona": "Parameras de Molina (Guadalajara)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681902",
+   "zona": "Parameras de Molina (Guadalajara)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681903",
+   "zona": "Alcarria de Guadalajara (Guadalajara)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681903",
+   "zona": "Alcarria de Guadalajara (Guadalajara)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "681903",
+   "zona": "Alcarria de Guadalajara (Guadalajara)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "684501",
+   "zona": "Sierra de San Vicente (Toledo)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "684501",
+   "zona": "Sierra de San Vicente (Toledo)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "684501",
+   "zona": "Sierra de San Vicente (Toledo)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "690801",
+   "zona": "Prepirineo de Barcelona (Barcelona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "690801",
+   "zona": "Prepirineo de Barcelona (Barcelona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "690801",
+   "zona": "Prepirineo de Barcelona (Barcelona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "690802",
+   "zona": "Depresión central de Barcelona (Barcelona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "690802",
+   "zona": "Depresión central de Barcelona (Barcelona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "690802",
+   "zona": "Depresión central de Barcelona (Barcelona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "690803",
+   "zona": "Prelitoral de Barcelona (Barcelona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.0,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "690803",
+   "zona": "Prelitoral de Barcelona (Barcelona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "690803",
+   "zona": "Prelitoral de Barcelona (Barcelona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "690804",
+   "zona": "Litoral de Barcelona (Barcelona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "690804",
+   "zona": "Litoral de Barcelona (Barcelona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "690804",
+   "zona": "Litoral de Barcelona (Barcelona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.3,
+   "lluvia_max_12h_mm": 0.3,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "691701",
+   "zona": "Pirineo de Girona (Girona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "691701",
+   "zona": "Pirineo de Girona (Girona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "691701",
+   "zona": "Pirineo de Girona (Girona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "691702",
+   "zona": "Prelitoral de Girona (Girona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "691702",
+   "zona": "Prelitoral de Girona (Girona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "691702",
+   "zona": "Prelitoral de Girona (Girona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "691703",
+   "zona": "Ampurdán (Girona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "691703",
+   "zona": "Ampurdán (Girona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "691703",
+   "zona": "Ampurdán (Girona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "691704",
+   "zona": "Litoral sur de Girona (Girona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "691704",
+   "zona": "Litoral sur de Girona (Girona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "691704",
+   "zona": "Litoral sur de Girona (Girona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "692501",
+   "zona": "Valle de Arán (Lleida)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "692501",
+   "zona": "Valle de Arán (Lleida)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.3,
+   "lluvia_max_12h_mm": 0.3,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "692501",
+   "zona": "Valle de Arán (Lleida)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "692502",
+   "zona": "Pirineo de Lleida (Lleida)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "692502",
+   "zona": "Pirineo de Lleida (Lleida)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.9,
+   "lluvia_max_12h_mm": 0.9,
+   "lluvia_max_1h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "692502",
+   "zona": "Pirineo de Lleida (Lleida)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "692503",
+   "zona": "Depresión central de Lleida (Lleida)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "692503",
+   "zona": "Depresión central de Lleida (Lleida)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.8,
+   "lluvia_max_12h_mm": 0.8,
+   "lluvia_max_1h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "692503",
+   "zona": "Depresión central de Lleida (Lleida)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694301",
+   "zona": "Depresión central de Tarragona (Tarragona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694301",
+   "zona": "Depresión central de Tarragona (Tarragona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694301",
+   "zona": "Depresión central de Tarragona (Tarragona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694302",
+   "zona": "Prelitoral norte de Tarragona (Tarragona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.3,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694302",
+   "zona": "Prelitoral norte de Tarragona (Tarragona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.4,
+   "lluvia_max_12h_mm": 0.3,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694302",
+   "zona": "Prelitoral norte de Tarragona (Tarragona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.0,
+   "lluvia_max_12h_mm": 0.0,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694303",
+   "zona": "Litoral norte de Tarragona (Tarragona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694303",
+   "zona": "Litoral norte de Tarragona (Tarragona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.4,
+   "lluvia_max_12h_mm": 0.4,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694303",
+   "zona": "Litoral norte de Tarragona (Tarragona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.8,
+   "lluvia_max_12h_mm": 0.8,
+   "lluvia_max_1h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694304",
+   "zona": "Litoral sur de Tarragona (Tarragona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.7,
+   "lluvia_max_12h_mm": 0.7,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694304",
+   "zona": "Litoral sur de Tarragona (Tarragona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694304",
+   "zona": "Litoral sur de Tarragona (Tarragona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694305",
+   "zona": "Prelitoral sur de Tarragona (Tarragona)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694305",
+   "zona": "Prelitoral sur de Tarragona (Tarragona)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 1.0,
+   "lluvia_max_12h_mm": 1.0,
+   "lluvia_max_1h_mm": 0.3,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "694305",
+   "zona": "Prelitoral sur de Tarragona (Tarragona)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "700601",
+   "zona": "Vegas del Guadiana (Badajoz)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "700601",
+   "zona": "Vegas del Guadiana (Badajoz)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "700601",
+   "zona": "Vegas del Guadiana (Badajoz)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "700602",
+   "zona": "La Siberia extremeña (Badajoz)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "700602",
+   "zona": "La Siberia extremeña (Badajoz)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "700602",
+   "zona": "La Siberia extremeña (Badajoz)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "700603",
+   "zona": "Barros y Serena (Badajoz)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "700603",
+   "zona": "Barros y Serena (Badajoz)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "700603",
+   "zona": "Barros y Serena (Badajoz)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "700604",
+   "zona": "Sur de Badajoz (Badajoz)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "700604",
+   "zona": "Sur de Badajoz (Badajoz)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "700604",
+   "zona": "Sur de Badajoz (Badajoz)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "701001",
+   "zona": "Norte de Cáceres (Cáceres)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "701001",
+   "zona": "Norte de Cáceres (Cáceres)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "701001",
+   "zona": "Norte de Cáceres (Cáceres)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "701002",
+   "zona": "Tajo y Alagón (Cáceres)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "701002",
+   "zona": "Tajo y Alagón (Cáceres)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "701002",
+   "zona": "Tajo y Alagón (Cáceres)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "701003",
+   "zona": "Meseta cacereña (Cáceres)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "701003",
+   "zona": "Meseta cacereña (Cáceres)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "701003",
+   "zona": "Meseta cacereña (Cáceres)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "701004",
+   "zona": "Villuercas y Montánchez (Cáceres)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "701004",
+   "zona": "Villuercas y Montánchez (Cáceres)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "701004",
+   "zona": "Villuercas y Montánchez (Cáceres)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "711501",
+   "zona": "Noroeste de A Coruña (A Coruña)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "711501",
+   "zona": "Noroeste de A Coruña (A Coruña)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "711501",
+   "zona": "Noroeste de A Coruña (A Coruña)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.3,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "711502",
+   "zona": "Oeste de A Coruña (A Coruña)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 1.6,
+   "lluvia_max_12h_mm": 1.6,
+   "lluvia_max_1h_mm": 0.4,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "711502",
+   "zona": "Oeste de A Coruña (A Coruña)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 2.3,
+   "lluvia_max_12h_mm": 2.3,
+   "lluvia_max_1h_mm": 0.5,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "711502",
+   "zona": "Oeste de A Coruña (A Coruña)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "711503",
+   "zona": "Interior de A Coruña (A Coruña)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.4,
+   "lluvia_max_12h_mm": 0.4,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "711503",
+   "zona": "Interior de A Coruña (A Coruña)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "711503",
+   "zona": "Interior de A Coruña (A Coruña)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "711504",
+   "zona": "Suroeste de A Coruña (A Coruña)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "711504",
+   "zona": "Suroeste de A Coruña (A Coruña)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "711504",
+   "zona": "Suroeste de A Coruña (A Coruña)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "712701",
+   "zona": "A Mariña (Lugo)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "712701",
+   "zona": "A Mariña (Lugo)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "712701",
+   "zona": "A Mariña (Lugo)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "712702",
+   "zona": "Centro de Lugo (Lugo)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "712702",
+   "zona": "Centro de Lugo (Lugo)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "712702",
+   "zona": "Centro de Lugo (Lugo)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "712703",
+   "zona": "Montaña de Lugo (Lugo)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "712703",
+   "zona": "Montaña de Lugo (Lugo)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "712703",
+   "zona": "Montaña de Lugo (Lugo)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "712704",
+   "zona": "Sur de Lugo (Lugo)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "712704",
+   "zona": "Sur de Lugo (Lugo)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "712704",
+   "zona": "Sur de Lugo (Lugo)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713201",
+   "zona": "Noroeste de Ourense (Ourense)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713201",
+   "zona": "Noroeste de Ourense (Ourense)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713201",
+   "zona": "Noroeste de Ourense (Ourense)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713202",
+   "zona": "Miño de Ourense (Ourense)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713202",
+   "zona": "Miño de Ourense (Ourense)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713202",
+   "zona": "Miño de Ourense (Ourense)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": -0.1,
+   "lluvia_max_12h_mm": 0.0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713203",
+   "zona": "Sur de Ourense (Ourense)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713203",
+   "zona": "Sur de Ourense (Ourense)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713203",
+   "zona": "Sur de Ourense (Ourense)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713204",
+   "zona": "Montaña de Ourense (Ourense)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713204",
+   "zona": "Montaña de Ourense (Ourense)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713204",
+   "zona": "Montaña de Ourense (Ourense)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713205",
+   "zona": "Valdeorras (Ourense)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713205",
+   "zona": "Valdeorras (Ourense)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713205",
+   "zona": "Valdeorras (Ourense)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713601",
+   "zona": "Rias Baixas (Pontevedra)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713601",
+   "zona": "Rias Baixas (Pontevedra)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "713601",
+   "zona": "Rias Baixas (Pontevedra)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "722801",
+   "zona": "Sierra de Madrid (Madrid)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "722801",
+   "zona": "Sierra de Madrid (Madrid)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "722801",
+   "zona": "Sierra de Madrid (Madrid)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "722802",
+   "zona": "Metropolitana y Henares (Madrid)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "722802",
+   "zona": "Metropolitana y Henares (Madrid)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "722802",
+   "zona": "Metropolitana y Henares (Madrid)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "722803",
+   "zona": "Sur, Vegas y Oeste (Madrid)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "722803",
+   "zona": "Sur, Vegas y Oeste (Madrid)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "722803",
+   "zona": "Sur, Vegas y Oeste (Madrid)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "733001",
+   "zona": "Altiplano de Murcia (Murcia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733001",
+   "zona": "Altiplano de Murcia (Murcia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733001",
+   "zona": "Altiplano de Murcia (Murcia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.7,
+   "lluvia_max_12h_mm": 0.6,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733002",
+   "zona": "Noroeste de Murcia (Murcia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733002",
+   "zona": "Noroeste de Murcia (Murcia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733002",
+   "zona": "Noroeste de Murcia (Murcia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733003",
+   "zona": "Vega del Segura (Murcia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733003",
+   "zona": "Vega del Segura (Murcia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733003",
+   "zona": "Vega del Segura (Murcia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733004",
+   "zona": "Valle del Guadalentín, Lorca y Águilas (Murcia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733004",
+   "zona": "Valle del Guadalentín, Lorca y Águilas (Murcia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733004",
+   "zona": "Valle del Guadalentín, Lorca y Águilas (Murcia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.3,
+   "lluvia_max_12h_mm": 0.3,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733005",
+   "zona": "Campo de Cartagena y Mazarrón (Murcia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733005",
+   "zona": "Campo de Cartagena y Mazarrón (Murcia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.3,
+   "lluvia_max_12h_mm": 0.3,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "733005",
+   "zona": "Campo de Cartagena y Mazarrón (Murcia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.3,
+   "lluvia_max_12h_mm": 0.3,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "743101",
+   "zona": "Vertiente cantábrica de Navarra (Navarra)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "743101",
+   "zona": "Vertiente cantábrica de Navarra (Navarra)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "743101",
+   "zona": "Vertiente cantábrica de Navarra (Navarra)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "743102",
+   "zona": "Centro de Navarra (Navarra)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "743102",
+   "zona": "Centro de Navarra (Navarra)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "743102",
+   "zona": "Centro de Navarra (Navarra)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "743103",
+   "zona": "Pirineo navarro (Navarra)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "743103",
+   "zona": "Pirineo navarro (Navarra)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "743103",
+   "zona": "Pirineo navarro (Navarra)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "743104",
+   "zona": "Ribera del Ebro de Navarra (Navarra)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "743104",
+   "zona": "Ribera del Ebro de Navarra (Navarra)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "743104",
+   "zona": "Ribera del Ebro de Navarra (Navarra)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "750101",
+   "zona": "Cuenca del Nervión (Araba/Álava)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "750101",
+   "zona": "Cuenca del Nervión (Araba/Álava)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "750101",
+   "zona": "Cuenca del Nervión (Araba/Álava)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "750102",
+   "zona": "Llanada alavesa (Araba/Álava)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "750102",
+   "zona": "Llanada alavesa (Araba/Álava)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "750102",
+   "zona": "Llanada alavesa (Araba/Álava)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "750103",
+   "zona": "Rioja alavesa (Araba/Álava)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "750103",
+   "zona": "Rioja alavesa (Araba/Álava)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "750103",
+   "zona": "Rioja alavesa (Araba/Álava)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "752001",
+   "zona": "Gipuzkoa litoral (Gipuzkoa)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "752001",
+   "zona": "Gipuzkoa litoral (Gipuzkoa)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "752001",
+   "zona": "Gipuzkoa litoral (Gipuzkoa)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "752002",
+   "zona": "Gipuzkoa interior (Gipuzkoa)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "752002",
+   "zona": "Gipuzkoa interior (Gipuzkoa)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "752002",
+   "zona": "Gipuzkoa interior (Gipuzkoa)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "754801",
+   "zona": "Bizkaia litoral (Bizkaia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "754801",
+   "zona": "Bizkaia litoral (Bizkaia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "754801",
+   "zona": "Bizkaia litoral (Bizkaia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "754802",
+   "zona": "Bizkaia interior (Bizkaia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "754802",
+   "zona": "Bizkaia interior (Bizkaia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "754802",
+   "zona": "Bizkaia interior (Bizkaia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy húmedo"
+   ]
+  },
+  {
+   "codigo": "770301",
+   "zona": "Litoral norte de Alicante (Alacant/Alicante)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.8,
+   "lluvia_max_12h_mm": 0.8,
+   "lluvia_max_1h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "770301",
+   "zona": "Litoral norte de Alicante (Alacant/Alicante)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 1.1,
+   "lluvia_max_12h_mm": 1.1,
+   "lluvia_max_1h_mm": 0.3,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "770301",
+   "zona": "Litoral norte de Alicante (Alacant/Alicante)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 1.3,
+   "lluvia_max_12h_mm": 1.4,
+   "lluvia_max_1h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "770302",
+   "zona": "Interior de Alicante (Alacant/Alicante)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "770302",
+   "zona": "Interior de Alicante (Alacant/Alicante)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "770302",
+   "zona": "Interior de Alicante (Alacant/Alicante)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.7,
+   "lluvia_max_12h_mm": 0.7,
+   "lluvia_max_1h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "770303",
+   "zona": "Litoral sur de Alicante (Alacant/Alicante)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "770303",
+   "zona": "Litoral sur de Alicante (Alacant/Alicante)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.3,
+   "lluvia_max_12h_mm": 0.3,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "770303",
+   "zona": "Litoral sur de Alicante (Alacant/Alicante)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 2.5,
+   "lluvia_max_12h_mm": 2.5,
+   "lluvia_max_1h_mm": 0.4,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771201",
+   "zona": "Interior norte de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.4,
+   "lluvia_max_12h_mm": 0.3,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771201",
+   "zona": "Interior norte de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771201",
+   "zona": "Interior norte de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771202",
+   "zona": "Litoral norte de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771202",
+   "zona": "Litoral norte de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771202",
+   "zona": "Litoral norte de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.5,
+   "lluvia_max_12h_mm": 0.5,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771203",
+   "zona": "Interior sur de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771203",
+   "zona": "Interior sur de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771203",
+   "zona": "Interior sur de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771204",
+   "zona": "Litoral sur de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.1,
+   "lluvia_max_12h_mm": 0.1,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771204",
+   "zona": "Litoral sur de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.6,
+   "lluvia_max_12h_mm": 0.6,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "771204",
+   "zona": "Litoral sur de Castellón (Castelló/Castellón)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774601",
+   "zona": "Interior norte de Valencia (València/Valencia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774601",
+   "zona": "Interior norte de Valencia (València/Valencia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774601",
+   "zona": "Interior norte de Valencia (València/Valencia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774602",
+   "zona": "Litoral norte de Valencia (València/Valencia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774602",
+   "zona": "Litoral norte de Valencia (València/Valencia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774602",
+   "zona": "Litoral norte de Valencia (València/Valencia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774603",
+   "zona": "Interior sur de Valencia (València/Valencia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774603",
+   "zona": "Interior sur de Valencia (València/Valencia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774603",
+   "zona": "Interior sur de Valencia (València/Valencia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774604",
+   "zona": "Litoral sur de Valencia (València/Valencia)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774604",
+   "zona": "Litoral sur de Valencia (València/Valencia)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "774604",
+   "zona": "Litoral sur de Valencia (València/Valencia)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.0,
+   "lluvia_max_12h_mm": 0.0,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "785101",
+   "zona": "Ceuta (Ceuta)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.2,
+   "lluvia_max_12h_mm": 0.2,
+   "lluvia_max_1h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "785101",
+   "zona": "Ceuta (Ceuta)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.7,
+   "lluvia_max_12h_mm": 0.6,
+   "lluvia_max_1h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "785101",
+   "zona": "Ceuta (Ceuta)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 1.0,
+   "lluvia_max_12h_mm": 0.9,
+   "lluvia_max_1h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "795201",
+   "zona": "Melilla (Melilla)",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "795201",
+   "zona": "Melilla (Melilla)",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "codigo": "795201",
+   "zona": "Melilla (Melilla)",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "lluvia_max_12h_mm": 0,
+   "lluvia_max_1h_mm": 0,
    "nivel_lluvia": "SIN AVISO",
    "nivel": "SIN AVISO",
    "agravantes": []

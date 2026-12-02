@@ -1,0 +1,46 @@
+digraph G {
+  rankdir=TB; nodesep=0.3; ranksep=0.6; fontname="DejaVu Sans";
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=20, margin="0.3,0.2"];
+  edge [fontname="DejaVu Sans", fontsize=18, penwidth=2];
+  label="Dana-alertas: flujo completo (estructura del commit 2)"; labelloc=t; fontsize=30;
+
+  inicio [label="INICIO\nGitHub Actions cada día\n(prevision.yml) o ejecución manual", fillcolor="#FFE9A8"];
+  config [label="configuracion + zonas.json\n~166 zonas AEMET: nombre, punto (lat/lon),\numbrales 12 h y 1 h, esquema (por defecto combinado)", fillcolor="#E0E0E0"];
+
+  subgraph cluster_datos { label="1. DESCARGA (datos.py)"; fontsize=24; style=dashed; color="#4682B4";
+    om [label="Open-Meteo\nprevisión ECMWF IFS:\nlluvia por hora, CAPE,\nhumedad del suelo", fillcolor="#CFE8FF"];
+    glofas [label="Open-Meteo GloFAS\ncaudal de ríos", fillcolor="#CFE8FF"];
+    mar [label="Open-Meteo Marine\ntemperatura del mar", fillcolor="#CFE8FF"];
+  }
+  subgraph cluster_calc { label="2. CÁLCULO (calculo.py + riesgo.py)"; fontsize=24; style=dashed; color="#2E8B57";
+    acum [label="Lluvia acumulada\n12 h móvil, 1 h máx. y 24 h", fillcolor="#D5F2DD"];
+    aemet [label="Nivel por umbrales AEMET\n(amarillo / naranja / rojo)", fillcolor="#D5F2DD"];
+    propio [label="Nivel propio\n(60 mm y 80 mm en 24 h)", fillcolor="#D5F2DD"];
+    comb [label="Esquema combinado:\nel mayor de los dos;\nsi coinciden, sube 1 nivel", fillcolor="#D5F2DD"];
+    agrav [label="Agravantes (solo si ya hay lluvia relevante):\nsuelo húmedo, caudal, CAPE, mar cálido", fillcolor="#D5F2DD"];
+    res [label="Resultado por zona:\nnivel final + motivos", fillcolor="#D5F2DD"];
+  }
+  subgraph cluster_sal { label="3. INFORME (informe.py)"; fontsize=24; style=dashed; color="#B8860B";
+    html [label="docs/index.html y páginas de casos", fillcolor="#FFF3C4"];
+    pages [label="GitHub Pages\nlcire.github.io/Dana-alertas", fillcolor="#FFF3C4"];
+  }
+  subgraph cluster_val { label="VALIDACIÓN: solo manual, NO corre en el uso diario"; fontsize=24; style=dashed; color="#8B3A62";
+    inival [label="INICIO 2 (manual)\nEjecución manual de los backtests:\nscripts de validación (backtests/)", fillcolor="#FFE9A8"];
+    era5 [label="Backtest ERA5\nDescarga Open-Meteo previous-runs\n(previsión de hace 1-5 días)\ny ERA5 (lo que pasó)\n1000 días, 12 casos", fillcolor="#F6D5E5"];
+    tigge [label="Backtest TIGGE\nPide a ECDS (ECMWF) 50 miembros\nValencia 2024 hecho; octubre y\nmarzo-abril 2024 en cola", fillcolor="#F6D5E5"];
+    avisos [label="Comparación con avisos reales\nDescarga archivo de avisos AEMET\nOpenData desde 2018\n(pendiente de clave)", fillcolor="#F6D5E5"];
+    tests [label="tests/ (pytest)\nsin descargas: datos de ejemplo\nreglas, zonas.json, cálculo", fillcolor="#F6D5E5"];
+  }
+
+  inicio -> config; config -> om; config -> glofas; config -> mar;
+  om -> acum [label=" lluvia"]; om -> agrav [label=" CAPE, suelo"];
+  glofas -> agrav; mar -> agrav;
+  acum -> aemet; acum -> propio; aemet -> comb; propio -> comb;
+  comb -> res; agrav -> res;
+  res -> html -> pages;
+  inival -> era5; inival -> tigge; inival -> avisos; inival -> tests;
+  era5 -> acum [style=dashed, label=" ajusta umbrales"];
+  tigge -> acum [style=dashed, label=" conjunto"];
+  avisos -> aemet [style=dashed, label=" compara"];
+  tests -> res [style=dashed, label=" comprueba"];
+}

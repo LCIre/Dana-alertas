@@ -1,9 +1,9 @@
-# Calcula la prevision cada dia (y cuando pulses "Run workflow") y publica la pagina en GitHub Pages.
-name: Prevision diaria
+# Calcula la previsión cada día (y cuando pulses "Run workflow") y publica la página en GitHub Pages.
+name: Previsión diaria
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 5 * * *"   # 05:17 UTC = 06:17 o 07:17 en Espana
+    - cron: "17 5 * * *"   # 05:17 UTC = 06:17 o 07:17 en España
 permissions:
   contents: read
   pages: write

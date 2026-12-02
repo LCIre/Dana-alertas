@@ -1,16 +1,18 @@
-"""Crea la pagina web (un unico HTML sin dependencias externas, legible en el movil)."""
+"""Crea la página web (un único HTML sin dependencias externas, legible en el móvil)."""
 from html import escape
 
-COLORES = {"SIN AVISO": "#d9ead3", "ATENCION": "#fff2cc", "ALTO": "#f9cb9c", "MUY ALTO": "#ea9999"}
+COLORES = {"SIN AVISO": "#d9ead3", "ATENCIÓN": "#fff2cc", "ALTO": "#f9cb9c", "MUY ALTO": "#ea9999"}
 
 
 def crear_html(filas: list[dict], actualizado: str) -> str:
-    """Una tabla por dia, zonas con aviso primero."""
+    """Una tabla por día: todas las zonas con aviso y, si hay pocas, las 10 con más lluvia (para ver el contexto)."""
     orden = list(COLORES)
     partes = []
     for fecha in sorted({f["fecha"] for f in filas}):
         del_dia = [f for f in filas if f["fecha"] == fecha]
         del_dia.sort(key=lambda f: (-orden.index(f["nivel"]), -f["lluvia_24h_mm"]))
+        con_aviso = [f for f in del_dia if f["nivel"] != "SIN AVISO"]
+        del_dia = con_aviso if len(con_aviso) >= 10 else del_dia[:10]
         filas_html = ""
         for f in del_dia:
             agravantes = ", ".join(f["agravantes"]) or "-"
@@ -24,6 +26,7 @@ def crear_html(filas: list[dict], actualizado: str) -> str:
 td,th{{border:1px solid #ccc;padding:4px;font-size:14px}}</style></head><body>
 <h1>Dana-alertas</h1><p><b>Experimento, no es un aviso oficial.</b> Avisos oficiales: AEMET.<br>Actualizado: {escape(actualizado)}</p>
 {''.join(partes)}
-<p>El nivel sale de la lluvia prevista en 24 h (ATENCION desde 60 mm, ALTO desde 80 mm). Los agravantes
-(suelo muy humedo, energia de tormenta, rio con caudal alto, mar caliente) suben un nivel cuando hay dos o mas.</p>
+<p>El nivel sale de la lluvia prevista (esquema combinado: umbrales oficiales de AEMET de cada zona en 12 h y 1 h,
+y nuestros 60 y 80 mm en 24 h). Los agravantes
+(suelo muy húmedo, energía de tormenta, río con caudal alto, mar caliente) suben un nivel cuando hay dos o más.</p>
 </body></html>"""

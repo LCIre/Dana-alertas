@@ -1,0 +1,433 @@
+[1] Umbrales y niveles de aviso. — aemet.es
+https://www.aemet.es/documentos/es/eltiempo/prediccion/avisos/plan_meteoalerta/METEOALERTA_ANX1_Umbrales_y_niveles_de_aviso.pdf
+
+| | Versión: 1 Umbrales y niveles de aviso Fecha: 31-may-2022 METEOALERTA_ANX1 Página 1 de 20 |
+| --- | --- |
+| | |
+| 1 | Criterios específicos para la emisión de avisos de FMA |
+| En el presente anexo se establecen los criterios específicos para la emisión de avisos de fenómenos meteorológicos adversos en lo referente a los umbrales utilizados en el ámbito del Plan Meteoalerta. Así, en el segundo apartado se facilitan los criterios para los fenómenos meteorológicos adversos o su zonificación es muy limitada, mientras que en el tercero variables que presentan distintos valores según las diferentes zonas geográficas. Las tablas se han realizado para cada Comunidad Autónoma, apartado umbrales elegidos para cada una de las variables especificadas en el segundo apartado. | que presentan un carácter más general, pues no están zonificados se indican los umbrales de las Ciudad Autónoma e isla. En el cuarto se ofrecen los mapas nacionales zonificados, coloreados según los distintos |
+| 2 | Criterios de aviso para tormentas, fenómenos costeros, aludes, galernas, rissagues, deshielos, nieblas y polvo en suspensión |
+
+## 2.1 Tormentas
+
+| Nivel | Características | | |
+| --- | --- | --- | --- |
+| Amarillo | Tormentas fuertes | | |
+| Naranja | Tormentas muy fuertes | | |
+| Rojo | Tormentas muy fuertes que por sus características excepcionales puedan tener un alto impacto | | |
+| Los umbrales se establecen tormentas: - «Fuertes»: tormentas localmente fuertes y/o rachas máximas de viento muy fuertes y/o granizo de diámetro superior a 1 cm. - «Muy fuertes»: precipitaciones fuertes, superiores a 90 km/h, o huracanadas, y/o granizo de diámetro superior a 2 cm. 2.2 Fenómenos costeros | a partir de con gran tormentas con localmente muy fuertes o torrenciales y/o rachas máximas de viento muy | la siguiente definición aparato eléctrico acompañadas extraordinario aparato | de la adjetivación de las de precipitaciones eléctrico acompañadas de |
+| Zonas | Amarillo | Naranja | Rojo |
+| Zonas costeras cantábricas y atlánticas | Viento de 50km/h (F7) o mar combinada que provoque oleaje de 4 metros | Viento de 60 km/h (F8) o mar combinada que provoque oleaje de 5 metros | Viento de 90 km/h (F10) o mar combinada que provoque oleaje de 8 metros |
+
+| | Zonas | Amarillo Naranja Rojo |
+| --- | --- | --- |
+| | Zonas costeras mediterráneas | Viento de Viento de Viento de 50km/h (F7) o 60 km/h (F8) o 90 km/h (F10) o mar combinada mar combinada mar combinada que provoque que provoque que provoque oleaje de 3 oleaje de 4 oleaje de 7 metros metros metros |
+| 2.3 | En las zonas costeras de y el 30 de septiembre, el criterio de emisión de avisos amarillos se relajará a Viento de 40 km/h Además de los criterios recogidos en las tablas, se tendrá en cuenta la evaluación de la situación de mareas vivas para la determinación del nivel de aviso por ser un factor importante en los impactos. Aludes | Illes Balears, en el periodo comprendido entre el 1 de mayo o mar combinada que provoque oleaje de 2 metros. |
+| | Nivel | Características |
+| | Amarillo | Nivel de peligro 4 (fuerte) con nivel de salida por debajo de los 2100 m o 5 (muy fuerte) con nivel de salida por encima de los 2100 metros |
+| | Naranja | Nivel de peligro 5 (muy fuerte) con nivel de salida por debajo de los 2100 metros |
+| | Rojo | Situación excepcional de riesgo generalizado de nivel naranja que afecte a una amplia zona |
+| 2.4 | Galernas Al tratarse de un fenómeno costero de carácter local, solamente afecta a las zonas costeras de Galicia, Asturias, Cantabria y País Vasco. | |
+| | Nivel | Características |
+| | Amarillo | Mar: Cambio brusco del viento, arreciando y rolando al  noroeste con fuerza 7 (50 km/h) Tierra: Giro brusco del viento al noroeste, aumentando  repentinamente con rachas fuertes, superiores a 60 km/h en el litoral |
+| | Naranja | Mar: Cambio brusco del viento, arreciando y rolando al  noroeste con fuerza 8 (60 km/h) Tierra: Giro brusco del viento al noroeste, aumentando  repentinamente con rachas muy fuertes, superiores a 90 km/h en el litoral |
+
+| | Rojo | Mar: Cambio brusco del viento, arreciando y rolando al  noroeste con fuerza 10 (90 km/h) Tierra: Giro brusco del viento al noroeste, aumentando  repentinamente con rachas huracanadas, superiores a 130 km/h en el litoral |
+| --- | --- | --- |
+| 2.5 | Rissagues Al tratarse de un fenómeno costero de carácter local, solamente afecta a zonas costeras de Illes Balears. | |
+| | Nivel | Características |
+| | Amarillo | Oscilaciones en la altura del agua del mar entre 0,7 y 1 metro |
+| | Naranja | Oscilaciones de la altura del agua del mar entre 1 y 2 metros |
+| | Rojo | Oscilaciones superiores a 2 metros en la altura del agua del mar |
+
+## 2.6 Deshielos
+
+Se emiten para las zonas de Castilla y León, Aragón, Navarra, La Rioja y Cantabria en las que hay acuerdo con las Confederaciones Hidrográficas del Duero y del Ebro para la provisión de la información hidrográfica necesaria para emitir los avisos (sombreadas en el mapa).
+
+| Nivel | Características |
+| --- | --- |
+| Amarillo | Cuando las condiciones de precipitación y ascenso de temperaturas, con anterior acumulación de nieve en cordilleras, así lo requieran, y se acuerde con la Confederación Hidrográfica correspondiente |
+| Naranja | Cuando las condiciones de precipitación y ascenso de temperaturas, con anterior acumulación de nieve en cordilleras, así lo requieran, y se acuerde con la Confederación Hidrográfica correspondiente |
+| Rojo | Cuando las condiciones de precipitación y ascenso de temperaturas, con anterior acumulación de nieve en cordilleras, así lo requieran, y se acuerde con la Confederación Hidrográfica correspondiente |
+| 2.7 Nieblas | |
+| Nivel | Características |
+| Amarillo | Nieblas densas, generalizadas y persistentes |
+
+## 2.8 Polvo en suspensión
+
+### Cuando se considere oportuno dar aviso se le asignará el nivel AMARILLO (normalmente con visibilidades por debajo de 3000 m).
+
+## 3 Umbrales y niveles de aviso por zonas para temperaturas máximas, temperaturas mínimas, racha máxima de viento, precipitación en 12 h, precipitación en 1 h y acumulación de nieve en 24 h.
+
+A continuación, se facilitan en tablas, ordenadas por Comunidades Autónomas, los umbrales 
+utilizados para cada zona de aviso. 
+En cuanto a las nevadas, hay que añadir que, como norma general, no se dará aviso de nieve 
+por encima de 600 metros en Illes Balears, de 2000 metros en Canarias y de 1500 metros en 
+las demás Comunidades Autónomas, aunque localmente puedan acordarse altitudes 
+inferiores con la Protección Civil correspondiente a nivel de zona. 
+
+Umbrales y niveles de aviso Versión: 1 Fecha: 31-may-2022 METEOALERTA_ANX1 Página 5 de 20
+
+3.1 COMUNIDAD AUTÓNOMA DE ANDALUCÍA umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 38 610401 Valle del Almanzora y Los Vélez Almería | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 610402 Nacimiento y Campo de Tabernas Almería | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 610403 Poniente y Almería Capital Almería | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 610404 Levante almeriense Almería | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 611101 Grazalema Cádiz | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 611102 Campiña gaditana Cádiz | 40 | 44 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 611103 Litoral gaditano Cádiz | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 611104 Estrecho Cádiz | 39 | 42 | -1 | -4 | -8 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 611401 Sierra y Pedroches Córdoba | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 611402 Campiña cordobesa Córdoba | 40 | 44 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 611403 Subbética cordobesa Córdoba | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 611801 Cuenca del Genil Granada | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 611802 Guadix y Baza Granada | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 611803 Nevada y Alpujarras Granada | 39 | 42 | -4 | -8 | -12 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 611804 Costa granadina Granada | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 612101 Aracena Huelva | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 612102 Andévalo y Condado Huelva | 40 | 44 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 612103 Litoral de Huelva Huelva | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 612301 Morena y Condado Jaén | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 612302 Cazorla y Segura Jaén | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 38 612303 Valle del Guadalquivir de Jaén Jaén | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 612304 Capital y Montes de Jaén Jaén | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 612901 Antequera Málaga | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 612902 Ronda Málaga | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 612903 Sol y Guadalhorce Málaga | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+METEOALERTA_ANX1 Página 6 de 20
+
+| 36 612904 Axarquía Málaga | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 38 614101 Sierra norte de Sevilla Sevilla | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 614102 Campiña sevillana Sevilla | 40 | 44 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 614103 Sierra sur de Sevilla Sevilla | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+## 3.2 COMUNIDAD AUTÓNOMA DE ARAGÓN
+
+umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CODIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | Amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 34 622201 Pirineo oscense Huesca | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 622202 Centro de Huesca Huesca | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 622203 Sur de Huesca Huesca | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 624401 Albarracín y Jiloca Teruel | 39 | 42 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 624402 Gúdar y Maestrazgo Teruel | 39 | 42 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 624403 Bajo Aragón de Teruel Teruel | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 625001 Cinco Villas de Zaragoza Zaragoza | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 625002 Ibérica zaragozana Zaragoza | 39 | 42 | -4 | -8 | -12 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 625003 Ribera del Ebro de Zaragoza Zaragoza | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+## 3.3 PRINCIPADO DE ASTURIAS
+
+umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CODIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | Amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 34 633301 Litoral occidental asturiano Asturias | 37 | 40 | -1 | -4 | -8 | 90 | 110 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 633302 Litoral oriental asturiano Asturias | 37 | 40 | -1 | -4 | -8 | 90 | 110 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 633303 Suroccidental asturiana Asturias | 37 | 40 | -6 | -10 | -14 | 90 | 110 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 34 633304 Central y Valles Mineros Asturias | 37 | 40 | -4 | -8 | -12 | 90 | 110 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 633305 Cordillera y Picos de Europa Asturias | 37 | 40 | -6 | -10 | -14 | 90 | 110 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+
+Umbrales y niveles de aviso Versión: 1
+
+Fecha: 31-may-2022
+
+METEOALERTA_ANX1 Página 7 de 20
+
+3.4 COMUNIDAD AUTÓNOMA DE ILLES BALEARS umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+645301 Ibiza y Formentera
+
+| CODIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | Amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 36 Formentera | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 120 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 645401 Sierra Tramontana Mallorca | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 120 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 645402 Norte y nordeste de Mallorca Mallorca | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 120 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 645403 Interior de Mallorca Mallorca | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 120 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 645404 Sur de Mallorca Mallorca | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 120 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 645405 Levante mallorquín Mallorca | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 120 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 645501 Menorca Menorca | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 120 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+
+Ibiza y
+
+3.5 COMUNIDAD AUTÓNOMA DE CANARIAS umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+659302 Cumbres de la Palma
+
+| CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 34 659001 Norte de Gran Canaria Las Palmas | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 659003 Cumbres de Gran Canaria Las Palmas | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 659004 Este, sur y oeste de Gran Canaria Las Palmas | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 659101 Lanzarote Las Palmas | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 659201 Fuerteventura Las Palmas | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| Sta. Cruz de 34 | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+| Sta. Cruz de 34 | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+| Sta. Cruz de 34 | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+| Sta. Cruz de 34 | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+| Sta. Cruz de 34 | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+| Sta. Cruz de 34 | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+Tenerife Tenerife Tenerife Tenerife Tenerife Tenerife
+
+659303 Este de la Palma
+
+659304 Oeste de la Palma
+
+659401 La Gomera
+
+659501 El Hierro
+
+659601 Norte de Tenerife
+
+METEOALERTA_ANX1 Página 8 de 20
+
+659602 Área Metropolitana de Tenerife
+
+34 37 40 -1 -4 -8 70 90 130 60 100 180 15 30 60 2 5 20
+
+Sta. Cruz de Tenerife
+
+34 37 40 -1 -4 -8 70 90 130 60 100 180 15 30 60 2 5 20
+
+Sta. Cruz de Tenerife
+
+659603 Este, sur y oeste de Tenerife
+
+3.6 COMUNIDAD AUTÓNOMA DE CANTABRIA umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CODIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | Amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 34 663901 Litoral cántabro Cantabria | 37 | 40 | -1 | -4 | -8 | 90 | 110 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 663902 Liébana Cantabria | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 34 663903 Centro y valle de Villaverde Cantabria | 37 | 40 | -4 | -8 | -12 | 90 | 110 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 663904 Cantabria del Ebro Cantabria | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+
+3.7 COMUNIDAD AUTÓNOMA DE CASTILLA Y LEÓN umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CODIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 36 670501 Meseta de Ávila Ávila | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 670502 Sistema Central de Ávila Ávila | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 670503 Sur de Ávila Ávila | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 670901 Cordillera Cantábrica de Burgos Burgos | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 670902 Norte de Burgos Burgos | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 670903 Condado de Treviño Burgos | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 670904 Meseta de Burgos Burgos | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 670905 Ibérica de Burgos Burgos | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 34 672401 Cordillera Cantábrica de León León | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 672402 Bierzo de León León | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 672403 Meseta de León León | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 673401 Cordillera Cantábrica de Palencia Palencia | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 673402 Meseta de Palencia Palencia | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+METEOALERTA_ANX1 Página 9 de 20
+
+| 36 673701 Meseta de Salamanca Salamanca | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 34 673702 Sistema Central de Salamanca Salamanca | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 673703 Sur de Salamanca Salamanca | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 674001 Meseta de Segovia Segovia | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 674002 Sistema Central de Segovia Segovia | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 34 674201 Ibérica de Soria Soria | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 674202 Meseta de Soria Soria | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 674203 Sistema Central de Soria Soria | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 674701 Meseta de Valladolid Valladolid | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 674901 Sanabria Zamora | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 674902 Meseta de Zamora Zamora | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+3.8 COMUNIDAD AUTONOMA DE CASTILLA-LA MANCHA umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 36 680201 La Mancha albaceteña Albacete | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 680202 Alcaraz y Segura Albacete | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 680203 Hellín y Almansa Albacete | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 681301 Montes del norte y Anchuras Ciudad Real | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 38 681302 La Mancha de Ciudad Real Ciudad Real | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 681303 Valle del Guadiana Ciudad Real | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 681304 Sierras de Alcudia y Madrona Ciudad Real | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 681601 Alcarria conquense Cuenca | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 681602 Serranía de Cuenca Cuenca | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 681603 La Mancha conquense Cuenca | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 681901 Serranía de Guadalajara Guadalajara | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 34 681902 Parameras de Molina Guadalajara | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 681903 Alcarria de Guadalajara Guadalajara | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 684501 Sierra de San Vicente Toledo | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+
+METEOALERTA_ANX1 Página 10 de 20
+
+684502 Valle del Tajo Toledo 38 40 44 -4 -8 -12 70 90 130 40 80 120 15 30 60 2 5 20 684503 Montes de Toledo Toledo 36 39 42 -4 -8 -12 70 90 130 40 80 120 15 30 60 5 20 40 684504 La Mancha toledana Toledo 38 40 44 -4 -8 -12 70 90 130 40 80 120 15 30 60 2 5 20
+
+3.9 COMUNIDAD AUTÓNOMA DE CATALUÑA umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 34 690801 Prepirineo de Barcelona Barcelona | 37 | 40 | -6 | -10 | -14 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 5 | 20 | 40 |
+| 36 690802 Depresión central de Barcelona Barcelona | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 690803 Prelitoral de Barcelona Barcelona | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 34 690804 Litoral de Barcelona Barcelona | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 34 691701 Pirineo de Girona y Llivia Girona | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 60 | 100 | 180 | 20 | 40 | 90 | 5 | 20 | 40 |
+| 36 691702 Prelitoral de Girona Girona | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 34 691703 Ampurdán Girona | 37 | 40 | -1 | -4 | -8 | 80 | 100 | 140 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 34 691704 Litoral sur de Girona Girona | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 34 692501 Valle de Arán Lleida | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 34 692502 Pirineo de Lleida Lleida | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 692503 Depresión central de Lleida Lleida | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 694301 Depresión central de Tarragona Tarragona | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 694302 Prelitoral norte de Tarragona Tarragona | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 694305 Prelitoral sur de Tarragona Tarragona | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 34 694303 Litoral norte de Tarragona Tarragona | 37 | 40 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 34 694304 Litoral sur de Tarragona Tarragona | 37 | 40 | -1 | -4 | -8 | 80 | 100 | 140 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+
+METEOALERTA_ANX1 Página 11 de 20
+
+3.10 COMUNIDAD AUTÓNOMA DE EXTREMADURA umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 38 700601 Vegas del Guadiana Badajoz | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 700602 La Siberia extremeña Badajoz | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 700603 Barros y Serena Badajoz | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 700604 Sur de Badajoz Badajoz | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 701001 Norte de Cáceres Cáceres | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 38 701002 Tajo y Alagón Cáceres | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 701003 Meseta cacereña Cáceres | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 701004 Villuercas y Montánchez Cáceres | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+## 3.11 COMUNIDAD AUTÓNOMA DE GALICIA
+
+umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 34 711501 Noroeste de A Coruña A Coruña | 37 | 40 | -1 | -4 | -8 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 711502 Oeste de A Coruña A Coruña | 37 | 40 | -1 | -4 | -8 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 711503 Interior de A Coruña A Coruña | 37 | 40 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 711504 Suroeste de A Coruña A Coruña | 37 | 40 | -1 | -4 | -8 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 712701 A Mariña Lugo | 37 | 40 | -1 | -4 | -8 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 712702 Centro de Lugo Lugo | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 712703 Montaña de Lugo Lugo | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 712704 Sur de Lugo Lugo | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 713201 Noroeste de Ourense Ourense | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 713202 Miño de Ourense Ourense | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 713203 Sur de Ourense Ourense | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 713204 Montaña de Ourense Ourense | 39 | 42 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 713205 Valdeorras Ourense | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 713601 Rias Baixas Pontevedra | 37 | 40 | -1 | -4 | -8 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+Umbrales y niveles de aviso Versión: 1 Fecha: 31-may-2022 METEOALERTA_ANX1 Página 12 de 20
+
+713602 Interior de Pontevedra Pontevedra 36 39 42 -4 -8 -12 70 90 130 40 80 120 15 30 60 2 5 20 713603 Miño de Pontevedra Pontevedra 34 37 40 -1 -4 -8 80 100 140 40 80 120 15 30 60 2 5 20
+
+## 3.12 COMUNIDAD AUTÓNOMA DE MADRID
+
+umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 34 722801 Sierra de Madrid Madrid | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 722802 Metropolitana y Henares Madrid | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 722803 Sur, Vegas y Oeste Madrid | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+3.13 COMUNIDAD AUTÓNOMA DE LA REGIÓN DE MURCIA umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 38 733001 Altiplano de Murcia Murcia | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 733002 Noroeste de Murcia Murcia | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 733003 Vega del Segura Murcia | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 38 733004 Valle del Guadalentín, Lorca y Águilas Murcia | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 733005 Campo de Cartagena y Mazarrón Murcia | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+## 3.14 COMUNIDAD FORAL DE NAVARRA
+
+umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 36 743101 Vertiente Cantábrica de Navarra Navarra | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 743102 Centro de Navarra Navarra | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 743103 Pirineo navarro Navarra | 37 | 40 | -6 | -10 | -14 | 80 | 100 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 5 | 20 | 40 |
+| 36 743104 Ribera del Ebro de Navarra Navarra | 39 | 42 | -4 | -8 | -12 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+METEOALERTA_ANX1 Página 13 de 20
+
+3.15 COMUNIDAD AUTÓNOMA DEL PAÍS VASCO umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 36 750101 Cuenca del Nervión Álava | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 750102 Llanada alavesa Álava | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 36 750103 Rioja alavesa Álava | 39 | 42 | -6 | -10 | -14 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 752001 Gipuzkoa litoral Gipuzkoa | 37 | 40 | -1 | -4 | -8 | 90 | 110 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 752002 Gipuzkoa interior Gipuzkoa | 37 | 40 | -4 | -8 | -12 | 90 | 110 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 754801 Bizkaia litoral Bizkaia | 37 | 40 | -1 | -4 | -8 | 90 | 110 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 34 754802 Bizkaia interior Bizkaia | 37 | 40 | -4 | -8 | -12 | 90 | 110 | 140 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+## 3.16 COMUNIDAD AUTÓNOMA DE LA RIOJA
+
+umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo nanja rojo amllo nanja rojo amllo nanja rojo amllo nanja rojo amllo nanja rojo amllo nanja rojo 762601 Ribera del Ebro de La Rioja La Rioja 36 39 42 -4 -8 -12 70 90 130 40 80 120 15 30 60 2 5 20 762602 Ibérica riojana La Rioja 34 37 40 -6 -10 -14 80 100 140 40 80 120 15 30 60 5 20 40
+
+## 3.17 COMUNIDAD AUTÓNOMA VALENCIANA
+
+umbrales temp. máximas temp. mínimas racha máxima precipitación 12 h precipitación 1 h nieve 24 h
+
+| CÓDIGO NOMBRE DE LA ZONA PROVINCIA amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 36 770301 Litoral norte de Alicante Alicante | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 38 770302 Interior de Alicante Alicante | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 770303 Litoral sur de Alicante Alicante | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 771201 Interior norte de Castellón Castellón | 39 | 42 | -6 | -10 | -14 | 80 | 100 | 140 | 60 | 100 | 180 | 20 | 40 | 90 | 5 | 20 | 40 |
+| 36 771202 Litoral norte de Castellón Castellón | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 771203 Interior sur de Castellón Castellón | 39 | 42 | -6 | -10 | -14 | 80 | 100 | 140 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 771204 Litoral sur de Castellón Castellón | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 774601 Interior norte de Valencia Valencia | 39 | 42 | -6 | -10 | -14 | 80 | 100 | 140 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 36 774602 Litoral norte de Valencia Valencia | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+
+Umbrales y niveles de aviso Versión: 1 Fecha: 31-may-2022 METEOALERTA_ANX1 Página 14 de 20
+
+| 774603 | Interior sur de Valencia | Valencia | 38 | 40 | 44 | -4 | -8 | -12 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 774604 | Litoral sur de Valencia | Valencia | 36 | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 60 | 100 | 180 | 20 | 40 | 90 | 2 | 5 | 20 |
+| 3.18 CIUDAD AUTÓNOMA DE CEUTA | | umbrales | temp. máximas | | | temp. mínimas | | | racha máxima | | | precipitación 12 h | | | precipitación 1 h | | | nieve | 24 h | |
+| CÓDIGO | NOMBRE DE LA ZONA | PROVINCIA | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| 785101 | Ceuta | Ceuta | 36 | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+| 3.19 CIUDAD AUTÓNOMA DE MELILLA | | umbrales | temp. máximas | | | temp. mínimas | | | racha máxima | | | precipitación 12 h | | | precipitación 1 h | | | nieve | 24 h | |
+| CÓDIGO | NOMBRE DE LA ZONA | PROVINCIA | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo | amllo | nanja | rojo |
+| 795201 | Melilla | Melilla | 36 | 39 | 42 | -1 | -4 | -8 | 70 | 90 | 130 | 40 | 80 | 120 | 15 | 30 | 60 | 2 | 5 | 20 |
+
+Umbrales y niveles de aviso Versión: 1 Fecha: 31-may-2022 METEOALERTA_ANX1 Página 15 de 20
+
+4 Mapas nacionales de los umbrales y niveles de aviso para temperaturas máximas, temperaturas mínimas, racha máxima de viento, precipitación en 12 h, precipitación en 1 h y acumulación de nieve en 24 h.
+
+## 4.1 Temperatura máxima Umbrales de temperatura máxima (ºC) por zonas de Meteoalerta según los colores asignados en el mapa, correspondientes a los niveles Amarillo | Naranja | Rojo
+
+Umbrales y niveles de aviso Versión: 1 Fecha: 31-may-2022 METEOALERTA_ANX1 Página 16 de 20
+
+## 4.2 Temperatura mínima Umbrales de temperatura mínima (ºC) por zonas de Meteoalerta según los colores asignados en el mapa, correspondientes a los niveles Amarillo | Naranja | Rojo
+
+Umbrales y niveles de aviso Versión: 1 Fecha: 31-may-2022 METEOALERTA_ANX1 Página 17 de 20
+
+4.3 Precipitación acumulada en 12 horas Umbrales de precipitación acumulada en 12 horas (mm) por zonas de Meteoalerta según los colores asignados en el mapa, correspondientes a los niveles Amarillo | Naranja | Rojo
+
+Umbrales y niveles de aviso Versión: 1 Fecha: 31-may-2022 METEOALERTA_ANX1 Página 18 de 20
+
+4.4 Precipitación acumulada en 1 hora Umbrales de precipitación acumulada en 1 hora (mm) por zonas de Meteoalerta según los colores asignados en el mapa, correspondientes a los niveles Amarillo | Naranja | Rojo
+
+Umbrales y niveles de aviso Versión: 1 Fecha: 31-may-2022 METEOALERTA_ANX1 Página 19 de 20
+
+## 4.5 Racha máxima de viento Umbrales de racha máxima de viento (km/h) por zonas de Meteoalerta según los colores asignados en el mapa, correspondientes a los niveles Amarillo | Naranja | Rojo
+
+Umbrales y niveles de aviso Versión: 1 Fecha: 31-may-2022 METEOALERTA_ANX1 Página 20 de 20
+
+4.6 Nieve acumulada en 24 horas (cm) 
+Umbrales de nieve acumulada en 24 horas (cm) por zonas de Meteoalerta según los colores asignados en el mapa, correspondientes 
+a los niveles Amarillo | Naranja | Rojo 
+
