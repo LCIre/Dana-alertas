@@ -1,0 +1,661 @@
+{
+ "actualizado": "2026-12-02 14:12 UTC",
+ "filas": [
+  {
+   "zona": "Valencia",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Valencia",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Valencia",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Alicante",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Alicante",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Alicante",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Castellon",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Castellon",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.6,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Castellon",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Murcia",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Murcia",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Murcia",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Almeria",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Almeria",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Almeria",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Granada",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Granada",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Granada",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Malaga",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Malaga",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Malaga",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Cadiz",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Cadiz",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Cadiz",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Sevilla",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Sevilla",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Sevilla",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Badajoz",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Badajoz",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Badajoz",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Madrid",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Madrid",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Madrid",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Toledo",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Toledo",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Toledo",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Cuenca",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Cuenca",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Cuenca",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Albacete",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Albacete",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Albacete",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Zaragoza",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Zaragoza",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Zaragoza",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Barcelona",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Barcelona",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Barcelona",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.3,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Girona",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Girona",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Girona",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Tarragona",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.3,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Tarragona",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.5,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Tarragona",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.1,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Valladolid",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Valladolid",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Valladolid",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Salamanca",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Salamanca",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Salamanca",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Burgos",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Burgos",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Burgos",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Bilbao",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Bilbao",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Bilbao",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Santander",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Santander",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Santander",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "A Coruna",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0.3,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "A Coruna",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0.2,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "A Coruna",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0.4,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Vigo",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Vigo",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Vigo",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": [
+    "suelo muy humedo"
+   ]
+  },
+  {
+   "zona": "Palma",
+   "fecha": "2026-12-02",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Palma",
+   "fecha": "2026-12-03",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  },
+  {
+   "zona": "Palma",
+   "fecha": "2026-12-04",
+   "lluvia_24h_mm": 0,
+   "nivel_lluvia": "SIN AVISO",
+   "nivel": "SIN AVISO",
+   "agravantes": []
+  }
+ ]
+}
